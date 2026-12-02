@@ -1,0 +1,1623 @@
+{
+  "keyword": "python programming",
+  "collected_at": "2026-12-02T13:56:04.422801+00:00",
+  "source": "TikTok web API responses intercepted with Playwright",
+  "videos": [
+    {
+      "video_id": "7670171700356680983",
+      "url": "https://www.tiktok.com/@zece_la_info/video/7670171700356680983",
+      "description": "Incepand de anul acesta, materia de clasa a 9-a la Informatica include limbajul de programare python asa ca in urmatoarea perioada voi posta mai multe tutoriale de python. Folosesc site-ul zecelainfo.ro - un site complet si extrem de util pentru elevii care isi doresc sa invete programare! Mult succes tuturor! #informatica #python #tutorial #programare #mateinfo ",
+      "created_at": "2026-08-04T13:43:44+00:00",
+      "create_time_unix": 1785851024,
+      "author": {
+        "id": "7271985993799418913",
+        "username": "zece_la_info",
+        "nickname": "zece_la_info",
+        "verified": false,
+        "avatar": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/7a9249b822753da49186a37b5bbb0ec5~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=10399&refresh_token=60ac8e34&x-expires=1796389200&x-signature=cXssmcSbNPTNVfq0kKupESoJZoE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "signature": "Platforma completa de pregatire la informatica pentru Examenele de Admitere si Examenul de Bacalaureat.",
+        "sec_uid": "MS4wLjABAAAA3JtWKFufEVFUikmhL2EX8mDOWYF_hgbnPH-DWQgytYwm7YUpO_E24hMrA5AljeoQ"
+      },
+      "author_stats": {
+        "followingCount": 17,
+        "followerCount": 5568,
+        "heartCount": 129100,
+        "videoCount": 611,
+        "diggCount": 733,
+        "heart": 129100,
+        "friendCount": 0
+      },
+      "stats": {
+        "plays": 81700,
+        "likes": 2569,
+        "comments": 53,
+        "shares": 1915,
+        "saves": 889,
+        "reposts": 0
+      },
+      "media": {
+        "cover": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oMiliCAicIL41ICwDPCONXIPDc7fBPjAyJc1Rx~tplv-tiktokx-origin.image?dr=10395&x-expires=1796389200&x-signature=qH%2BbBplly05FEb1oRF1%2FyD7hwUI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "origin_cover": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osGQSfajLD24EI4jj4FbAvQEjAwVB08fI9DU3e~tplv-tiktokx-origin.image?dr=10395&x-expires=1796389200&x-signature=wOJQ6vlDdwx4wQYonDOkJbuAS6E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "dynamic_cover": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oc7P1CI4XBBcwiAfIMJCA1RxcyiJIONiLLHDPF~tplv-tiktokx-origin.image?dr=10395&x-expires=1796389200&x-signature=haaS%2FSIss5RjURefW%2B5GE%2FGuDKA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "play_url": "https://v16-webapp-prime.tiktok.com/video/tos/useast2a/tos-useast2a-ve-68c810-euttp/owD14hXiHAM4QIJ1wIicO7yBfPRNcNPiCCA5xE/?a=1988&bti=ODszNWYuMDE6&&bt=240&ft=-Csk_mBPPD12NjajcY-Ux7K5hY3W3wv25HcAp&mime_type=video_mp4&rc=NTQ2N2lmNjU7M2g5ZDc7ZkBpM2c8bnI5cnl4PDMzbzczNUAuLjQtNjUzNjExYy5gNS0uYSNibGAuMmQ0a2xhLS1kMTFzcw%3D%3D&expire=1796392707&l=20261202135421FB07738F7FF46B39690F&ply_type=2&policy=2&signature=91a57a98c533132ec30789d1c29c4931&tk=tt_chain_token&btag=e00098000",
+        "download_url": "https://v16-webapp-prime.tiktok.com/video/tos/no1a/tos-no1a-ve-0068-no/oEAaI9B7OdPPXHjixDSRyXfiQc4iIC1cCEwAQN/?a=1988&bti=ODszNWYuMDE6&&bt=265&eid=5376&ft=-Csk_mBPPD12NjajcY-Ux7K5hY3W3wv25HcAp&mime_type=video_mp4&rc=PGVoNTc2ZzY6PDg1PDlpM0BpM2c8bnI5cnl4PDMzbzczNUAuLy02NDQxNTUxMl4zMV5jYSNibGAuMmQ0a2xhLS1kMTFzcw%3D%3D&expire=1796392707&l=20261202135421FB07738F7FF46B39690F&ply_type=2&policy=2&signature=d95183d261de758acec5c17c47265332&tk=tt_chain_token&btag=e00098000",
+        "duration_sec": 245,
+        "width": 576,
+        "height": 1024,
+        "ratio": "540p",
+        "image_post": null
+      },
+      "music": {
+        "id": "7670171747213003542",
+        "title": "sunet original",
+        "author": "zece_la_info",
+        "original": true,
+        "play_url": "https://v16-webapp-prime.tiktok.com/video/tos/no1a/tos-no1a-v-2370-no/o4NppWDTIMU34MokQAd3EefTB86plqLQX3ie9A/?a=1988&bti=ODszNWYuMDE6&&bt=125&ft=GNDpcInz7ThEAH9VXq8Zmo&mime_type=audio_mpeg&rc=OmRlM2llZDtlOzRoZjc7aUBpank5ZW85cjh4PDMzbzU8NUA1YV4uMTM2X2AxNF5iLTZgYSNeMWszMmQ0bWxhLS1kMTFzcw%3D%3D&expire=1796223507&l=20261202135421FB07738F7FF46B39690F&ply_type=3&policy=3&signature=402ae77e1ab7ac2a6b345041d1f7cd3e&tk=0&btag=e00098000"
+      },
+      "hashtags": [
+        "informatica",
+        "python",
+        "tutorial",
+        "programare",
+        "mateinfo"
+      ],
+      "challenges": [
+        "informatica",
+        "python",
+        "tutorial",
+        "programare",
+        "mateinfo"
+      ],
+      "location": null,
+      "is_ad": false,
+      "duet_enabled": true,
+      "stitch_enabled": true,
+      "comments_meta": {
+        "total": 53,
+        "has_more": true
+      },
+      "comments": [
+        {
+          "comment_id": "7670619201258160898",
+          "text": "Iată ce poate să facă Python!",
+          "created_at": "2026-08-05T18:40:20+00:00",
+          "create_time_unix": 1785955220,
+          "likes": 2,
+          "reply_count": 3,
+          "is_author_liked": true,
+          "language": "ro",
+          "author": {
+            "id": "6911264917711356934",
+            "username": "prisacariuadrian",
+            "nickname": "Prisacariu Adrian530",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/7326251556317462533~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=fbd87815&x-expires=1796302800&x-signature=Dmfj%2Bk%2F%2F9sLsc%2FE9Ek5V0E8ndAI%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7670270327570596630",
+          "text": "temple os cand?",
+          "created_at": "2026-08-04T20:06:36+00:00",
+          "create_time_unix": 1785873996,
+          "likes": 14,
+          "reply_count": 1,
+          "is_author_liked": false,
+          "language": "es",
+          "author": {
+            "id": "6741417952506446853",
+            "username": "marius_barbutean69",
+            "nickname": "Marius",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/6cc193688f12617d3a0090603c9274f5~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=9ff16322&x-expires=1796302800&x-signature=BHwVV9f44aCYAhiJDsjGwsq8c5o%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7670217828034151190",
+          "text": "70% din profii de info sunt profi de mate-fizica reprofilati cu reforma aia dinainte de 2010, acum sa vad eu cum o sa învețe ei python😂",
+          "created_at": "2026-08-04T16:43:03+00:00",
+          "create_time_unix": 1785861783,
+          "likes": 121,
+          "reply_count": 8,
+          "is_author_liked": true,
+          "language": "ro",
+          "author": {
+            "id": "6617487152760815622",
+            "username": "steffannn_",
+            "nickname": "stefan",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/a574c8cd47c3c6b518a32566967f068c~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=eeebd445&x-expires=1796302800&x-signature=sSf7dM1I3LNGwUQwfmGcmLxvx1M%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7670176040145126166",
+          "text": "da, ca profesorii stau de învățat! pe 40 de milioane....",
+          "created_at": "2026-08-04T14:00:51+00:00",
+          "create_time_unix": 1785852051,
+          "likes": 27,
+          "reply_count": 6,
+          "is_author_liked": true,
+          "language": "ro",
+          "author": {
+            "id": "6989229703178961925",
+            "username": "anaanais0906",
+            "nickname": "Ana",
+            "avatar": "https://p19-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/7330998424705171462~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=39aea3fa&x-expires=1796302800&x-signature=vC5WEnr6Nyzpu0Z79W68GoKSkU4%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7670486657963705110",
+          "text": "Este mai ușor limbajul Python,C++ fiind unul dintre cele mai greoaie limbaje",
+          "created_at": "2026-08-05T10:06:02+00:00",
+          "create_time_unix": 1785924362,
+          "likes": 1,
+          "reply_count": 1,
+          "is_author_liked": true,
+          "language": "ro",
+          "author": {
+            "id": "6771360871400817670",
+            "username": "razvanandrei543",
+            "nickname": "Razvan Andrei",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/a055c753b8f082a286b40b885f26cae5~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=5be6cc3a&x-expires=1796302800&x-signature=59PJU1qQSqeQb83yp3i9nvkA6R8%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7670176196168860438",
+          "text": "si cei care au invatat c++ pana acum vor da bacul din c++ , nu? Debea cand ajung cei cu python in a 12 a se va schimba examenul?",
+          "created_at": "2026-08-04T14:01:22+00:00",
+          "create_time_unix": 1785852082,
+          "likes": 12,
+          "reply_count": 1,
+          "is_author_liked": true,
+          "language": "ro",
+          "author": {
+            "id": "6719874876993422342",
+            "username": "user794271765582452",
+            "nickname": "user7942717655824",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/7322064248304697350~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=337d073e&x-expires=1796302800&x-signature=KvxW1fBBoOiQ2jsajufkNlMDrzM%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7670559621752685335",
+          "text": "bă asta știe oricine eu acum am 15 știam asta de la vreo 8-9 ani",
+          "created_at": "2026-08-05T14:49:10+00:00",
+          "create_time_unix": 1785941350,
+          "likes": 3,
+          "reply_count": 0,
+          "is_author_liked": true,
+          "language": "ro",
+          "author": {
+            "id": "7456404696753062945",
+            "username": ".tudor_12",
+            "nickname": ".tudor_12",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/fc3ebf4457429a3d2e6b41039c79824c~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=8ed0fbd7&x-expires=1796302800&x-signature=DIj0rGtzvVAJ6GaKKZHHPKFqkmY%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7670566523773797142",
+          "text": "Pana la terminarea liceului cred ca o sa punem bazele la Gta 7😂",
+          "created_at": "2026-08-05T15:16:02+00:00",
+          "create_time_unix": 1785942962,
+          "likes": 15,
+          "reply_count": 0,
+          "is_author_liked": false,
+          "language": "ro",
+          "author": {
+            "id": "7518641655983146017",
+            "username": "gabionu60",
+            "nickname": "🎲",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/c5fe86803d7dfd1c788157a96a076d05~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=b349d974&x-expires=1796302800&x-signature=YzpRtk2HFnuqT49FO9nO%2B9%2FAk5A%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7670850895014216470",
+          "text": "Io care per total toate orele din acest 4 ani mai puține ore decât ar trebui un an\nprofa venea cand avea chef...\nera directoarea",
+          "created_at": "2026-08-06T09:39:38+00:00",
+          "create_time_unix": 1786009178,
+          "likes": 0,
+          "reply_count": 0,
+          "is_author_liked": false,
+          "language": "ro",
+          "author": {
+            "id": "7568901927065469984",
+            "username": "stefii._.kid",
+            "nickname": "Stefi☆",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/2d860f6f913f3636d67db9588fbae969~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=868de493&x-expires=1796302800&x-signature=4IiN%2FDNgOJZ9hJ8RNzadIaNRiAU%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7682350195296862998",
+          "text": "Nepotul meu e clasa a 11-a si spune ca la informatica nu se face nimic la scoala normala.El invata singur in particular adevarata informatica",
+          "created_at": "2026-09-06T09:22:57+00:00",
+          "create_time_unix": 1788686577,
+          "likes": 0,
+          "reply_count": 0,
+          "is_author_liked": false,
+          "language": "ro",
+          "author": {
+            "id": "7531388612299490336",
+            "username": "ingrid22109",
+            "nickname": "ingrid22",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/897b62c4971796459016606a4847b7ba~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=359d75b8&x-expires=1796302800&x-signature=SFHS3SauJ20nZ%2BS%2FkjZqxiE2QU8%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7670290337990525718",
+          "text": "refuz sa cred",
+          "created_at": "2026-08-04T21:24:15+00:00",
+          "create_time_unix": 1785878655,
+          "likes": 19,
+          "reply_count": 0,
+          "is_author_liked": true,
+          "language": "ro",
+          "author": {
+            "id": "7426412000416400417",
+            "username": "galactus1771",
+            "nickname": "Galactus1771",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/d83885a451a9831a79f21a5cd3d80adc~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=fb20b190&x-expires=1796302800&x-signature=mw%2BMEF7ahW3Ml6cu7Zf22er299w%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7670491427809313539",
+          "text": "te rog spune mi ca e o gluma",
+          "created_at": "2026-08-05T10:24:32+00:00",
+          "create_time_unix": 1785925472,
+          "likes": 56,
+          "reply_count": 0,
+          "is_author_liked": true,
+          "language": "it",
+          "author": {
+            "id": "7188787389979952134",
+            "username": "eduard.cretuuu",
+            "nickname": "Eduard",
+            "avatar": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/97578ea43660fe30d14bb6ea46431257~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=144bbe7c&x-expires=1796302800&x-signature=zV2Unf1L9j%2BE0KgvohQ9qH54Zjk%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7670572935267336982",
+          "text": "eu am terminat a 12 a mate info si inca n am trecut de c++",
+          "created_at": "2026-08-05T15:41:00+00:00",
+          "create_time_unix": 1785944460,
+          "likes": 1,
+          "reply_count": 0,
+          "is_author_liked": false,
+          "language": "fr",
+          "author": {
+            "id": "6818856920884855814",
+            "username": "uchiha_madara1060",
+            "nickname": "Madara",
+            "avatar": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/16b24e861c45a792ca4b9c7470dfa0e4~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=3e50678e&x-expires=1796302800&x-signature=jgu6qvcRcqkz1Hf9DXRjdeothH0%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7670281946828555030",
+          "text": "wow ce bun",
+          "created_at": "2026-08-04T20:51:41+00:00",
+          "create_time_unix": 1785876701,
+          "likes": 1,
+          "reply_count": 0,
+          "is_author_liked": true,
+          "language": "fr",
+          "author": {
+            "id": "6967364963632120837",
+            "username": "camouflagez1",
+            "nickname": "جبريل🗨️",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/c4a17ae9a6cc843a8fb9843c8383cda9~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=54db945c&x-expires=1796302800&x-signature=kcMyByVRo1I60T15OzKQI7XZQZA%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7670416282009633558",
+          "text": "nice",
+          "created_at": "2026-08-05T05:33:46+00:00",
+          "create_time_unix": 1785908026,
+          "likes": 1,
+          "reply_count": 0,
+          "is_author_liked": true,
+          "language": "en",
+          "author": {
+            "id": "6859328035981788166",
+            "username": "ggflorian16",
+            "nickname": "ggflorian",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/musically-maliva-obj/1594805258216454~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=4aebeca7&x-expires=1796302800&x-signature=b8E%2FO0AQ8pWJR57%2FpcGvQttPIpY%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7670495762724569878",
+          "text": "sa dea domnu sa fie real",
+          "created_at": "2026-08-05T10:41:37+00:00",
+          "create_time_unix": 1785926497,
+          "likes": 4,
+          "reply_count": 0,
+          "is_author_liked": true,
+          "language": "ro",
+          "author": {
+            "id": "7241557249507017754",
+            "username": "rehyxxz",
+            "nickname": "rehyxx🪐",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/f4d73e2b64baadd51a89f42c41fd88b9~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=77b8ebe2&x-expires=1796302800&x-signature=X14cxgWmZzFzwVOZoKskSXARsBE%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7670239428481352470",
+          "text": "eu nu cred ca m am dus la mate info, am invatat un cacat si am dat bacul la bio, si ACUM baca python? ma i.pusc",
+          "created_at": "2026-08-04T18:06:46+00:00",
+          "create_time_unix": 1785866806,
+          "likes": 3,
+          "reply_count": 0,
+          "is_author_liked": true,
+          "language": "fr",
+          "author": {
+            "id": "6806764321672299525",
+            "username": "euzofu",
+            "nickname": "⃟",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/da1b27c2f71d07e983a016c24f369fb8~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=622d6fff&x-expires=1796302800&x-signature=qdGg%2FqGtLoek%2FbsBHezNtxPxE6Y%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7670272103790527235",
+          "text": "c++ era un limbaj mai util, deoarece era mai apropiat de lucrarea pe procesor si cu memoria, dar mna.",
+          "created_at": "2026-08-04T20:13:24+00:00",
+          "create_time_unix": 1785874404,
+          "likes": 0,
+          "reply_count": 2,
+          "is_author_liked": false,
+          "language": "ro",
+          "author": {
+            "id": "7401121906361500704",
+            "username": "roby_rob13",
+            "nickname": "Roby_Rob13",
+            "avatar": "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/0bec113f4767e59738ff3e62bd722cc8~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=8723b1bc&x-expires=1796302800&x-signature=%2Fj0KjaU3K7qJF33L840pCFIht30%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7670326453007303446",
+          "text": "pai și c++ nu se va mai preda?",
+          "created_at": "2026-08-04T23:44:47+00:00",
+          "create_time_unix": 1785887087,
+          "likes": 4,
+          "reply_count": 1,
+          "is_author_liked": true,
+          "language": "ro",
+          "author": {
+            "id": "6868901477701207045",
+            "username": "3liot_ald3rson",
+            "nickname": "3liot_ald3rson",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/87d3c54d1c6db5c13a2a1ed3e5f0bf9b~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=043673a9&x-expires=1796302800&x-signature=1xj6xFXR0Fhhd%2FlwIQ5asyr3DiU%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "7250355072511626539",
+      "url": "https://www.tiktok.com/@evolvedata22/video/7250355072511626539",
+      "description": "Python Project for Beginners 👨‍💻🐍 #coding #programming #softwareengineer #fyp #python ",
+      "created_at": "2023-06-30T06:00:51+00:00",
+      "create_time_unix": 1688104851,
+      "author": {
+        "id": "7231017098079732778",
+        "username": "evolvedata22",
+        "nickname": "Evolve - Data & Code",
+        "verified": false,
+        "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/3e73295ca306e66dddecc8cd2998a46b~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=10399&refresh_token=1b75c9bf&x-expires=1796389200&x-signature=s2Bgca6U1LL7XVf5a5Jg8BdwLsc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "signature": "Lover of data and code.\n\nevolvedatainquiries@gmail.com",
+        "sec_uid": "MS4wLjABAAAAuYCN32q0OmF_5kJMtrMDcLuPG_LRWX4ordM6evXookL-V6HZ13q3avnbbD968dYq"
+      },
+      "author_stats": {
+        "followingCount": 4,
+        "followerCount": 76400,
+        "heartCount": 352600,
+        "videoCount": 120,
+        "diggCount": 0,
+        "heart": 352600,
+        "friendCount": 0
+      },
+      "stats": {
+        "plays": 2100000,
+        "likes": 113800,
+        "comments": 941,
+        "shares": 3144,
+        "saves": 42239,
+        "reposts": 0
+      },
+      "media": {
+        "cover": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/34747fa21b9245019942129e332153e3_1688104852~tplv-tiktokx-origin.image?dr=10395&x-expires=1796389200&x-signature=a4yGOgm9bUfpnWjGBnzox7vD7jM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "origin_cover": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/3568887640fc416d867b7c0f9b31ccdc_1688104852~tplv-tiktokx-origin.image?dr=10395&x-expires=1796389200&x-signature=MxYSaLisA2A%2BlSOmOkKzqJkr5BI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "dynamic_cover": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/2f4560e24b2840e2ace3625881ab41d8_1688104852~tplv-tiktokx-origin.image?dr=10395&x-expires=1796389200&x-signature=O53dl6j64MOIk3APOIKzomcIEao%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "play_url": "https://v16-webapp-prime.tiktok.com/video/tos/alisg/tos-alisg-ve-37c799-sg/owuwDubnSQdbRmkEwbRs0njmeB5AdDwzeSK9og/?a=1988&bti=ODszNWYuMDE6&&bt=150&ft=-Csk_mBPPD12NjajcY-Ux7K5hY3W3wv25HcAp&mime_type=video_mp4&rc=NGQzZmY7ZDpmPDhmOWQ2OkBpM2t3OWg6Zmk5bDMzZzczNEBhYjZjXjE2XzYxNTMvMS9iYSNvMy9wcjRfbGNgLS1kMS9zcw%3D%3D&expire=1796392492&l=20261202135421FB07738F7FF46B39690F&ply_type=2&policy=2&signature=aba7dc41e9eb8644866d0075ede3a9a9&tk=tt_chain_token&btag=e00088000",
+        "download_url": "https://v16-webapp-prime.tiktok.com/video/tos/alisg/tos-alisg-ve-37c799-sg/oERBweDwXw9bkdnw5kz3AsSeuGQEoHmunmbjDg/?a=1988&bti=ODszNWYuMDE6&&bt=190&ft=-Csk_mBPPD12NjajcY-Ux7K5hY3W3wv25HcAp&mime_type=video_mp4&rc=aGhoOTtoZTw6ZjNoOWlmNEBpM2t3OWg6Zmk5bDMzZzczNEAuNjZgL15jNS0xMS1fM19iYSNvMy9wcjRfbGNgLS1kMS9zcw%3D%3D&expire=1796392492&l=20261202135421FB07738F7FF46B39690F&ply_type=2&policy=2&signature=e9fd63875736d0f5acfe7f1d53d9cc05&tk=tt_chain_token&btag=e00088000",
+        "duration_sec": 30,
+        "width": 576,
+        "height": 1024,
+        "ratio": "540p",
+        "image_post": null
+      },
+      "music": {
+        "id": "6799585653702019073",
+        "title": "Lofi",
+        "author": "Domknowz",
+        "original": false,
+        "play_url": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/oIBp1nGBU3JEtAFZytMO7mCQXYgff1yEiBRInD"
+      },
+      "hashtags": [
+        "coding",
+        "programming",
+        "softwareengineer",
+        "fyp",
+        "python"
+      ],
+      "challenges": [
+        "coding",
+        "programming",
+        "softwareengineer",
+        "fyp",
+        "python"
+      ],
+      "location": null,
+      "is_ad": false,
+      "duet_enabled": true,
+      "stitch_enabled": true,
+      "comments_meta": {
+        "total": 941,
+        "has_more": true
+      },
+      "comments": [
+        {
+          "comment_id": "7273643541656797985",
+          "text": "beginner here: what is ‘+=‘?",
+          "created_at": "2023-09-01T00:12:51+00:00",
+          "create_time_unix": 1693527171,
+          "likes": 51,
+          "reply_count": 9,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7079324434570118149",
+            "username": "therealblbbl",
+            "nickname": "blbbl",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/9cf5503b3bd5ba7965de7b2509378234~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=3ab792de&x-expires=1796302800&x-signature=Lxb5bnSa%2BschVuwuFxhqODipSos%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7270516430079492870",
+          "text": "python is so easy😭",
+          "created_at": "2023-08-23T13:57:12+00:00",
+          "create_time_unix": 1692799032,
+          "likes": 157,
+          "reply_count": 21,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7194636019689686021",
+            "username": "motionquotes0",
+            "nickname": "MotionWithQuotes",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/3ebc811cbb0b88f990510a725c129051~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=9d9d3c28&x-expires=1796302800&x-signature=Cd74LAz6T8rgOC3FjxzMUUHaPYk%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7255953347508060934",
+          "text": "im not sure but thats a string and not a list",
+          "created_at": "2023-07-15T08:05:04+00:00",
+          "create_time_unix": 1689408304,
+          "likes": 4,
+          "reply_count": 1,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "6821819036789146630",
+            "username": "lc9gamer",
+            "nickname": "Lc9 Gamer",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/857fc0d30bdbf96256302a6f3ca2edd0~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=7dcccdcd&x-expires=1796302800&x-signature=Uh%2F6P5YVE5sIB0%2BM7yxQiscgWX8%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7460315782237815583",
+          "text": "What is the first line? What does import random mean?",
+          "created_at": "2025-01-16T01:15:36+00:00",
+          "create_time_unix": 1736990136,
+          "likes": 2,
+          "reply_count": 4,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "6932681316631610374",
+            "username": "bringme_armani",
+            "nickname": "🥑 porqué",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/6a25500b78af805819e69ef535a7048b~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=eced9e8c&x-expires=1796302800&x-signature=J2vpg0tOLtTkZoencITYTZLFzRs%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7264658500658217729",
+          "text": "Hello sir.....sir I want to learn hacking....Iam beginner....what will I do first",
+          "created_at": "2023-08-07T19:05:38+00:00",
+          "create_time_unix": 1691435138,
+          "likes": 8,
+          "reply_count": 10,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "6949948960237175814",
+            "username": "saqib3308",
+            "nickname": "Muhammad Saqib",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/3be1f8ae55bf7cd9b1bcf41804ac017e~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=9e66809e&x-expires=1796302800&x-signature=DndQCIKEUrNZWgz%2FmPuRM0nwpik%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7282091675765375746",
+          "text": "Hi i am a beginner, where are you typing the codes? python only gives me a black window to type on",
+          "created_at": "2023-09-23T18:35:27+00:00",
+          "create_time_unix": 1695494127,
+          "likes": 12,
+          "reply_count": 5,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "6781432515162473478",
+            "username": "hazarch000",
+            "nickname": "HazarCh",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/9a03c898bbbf55f289a623983cf9e6f4~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=d2d41d68&x-expires=1796302800&x-signature=1PnoFfMZwWXSoqtq0ieAzsu0mmE%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7255565550791820075",
+          "text": "Where do u code?",
+          "created_at": "2023-07-14T07:00:36+00:00",
+          "create_time_unix": 1689318036,
+          "likes": 6,
+          "reply_count": 5,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "6857219133311271942",
+            "username": "aey_mango",
+            "nickname": "brbrbatabang",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/9a332c550eb353aa0b2517f55c594dcf~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=27b28543&x-expires=1796302800&x-signature=NqcsNzstux1VIqfDyZYcruwioxc%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7268205332156678917",
+          "text": "I don’t understand anything about coding can I still learn about python?",
+          "created_at": "2023-08-17T08:29:01+00:00",
+          "create_time_unix": 1692260941,
+          "likes": 16,
+          "reply_count": 8,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7254936578233369606",
+            "username": "oah3456",
+            "nickname": "oahavester",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/bb5e31df5158f03bdafee37c061c8409~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=b367f746&x-expires=1796302800&x-signature=F4nOMdDZhocthfuQRR%2FeXw%2Bigg0%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7386056181850211090",
+          "text": "To learn python, you can just take my course eheheheh💙",
+          "created_at": "2024-06-29T22:30:30+00:00",
+          "create_time_unix": 1719700230,
+          "likes": 3,
+          "reply_count": 2,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7386049423674491922",
+            "username": "fatimaaijaz70",
+            "nickname": "fatimaaijaz70",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/7386051340373327890~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=8668c159&x-expires=1796302800&x-signature=zA4p2SQ9zAKa3Hb3x01OMKGxPCA%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7268040858153648929",
+          "text": "how did you gat thé colors? my python looks like cmd",
+          "created_at": "2023-08-16T21:51:00+00:00",
+          "create_time_unix": 1692222660,
+          "likes": 15,
+          "reply_count": 10,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "6980444123299972102",
+            "username": "spen.e",
+            "nickname": "Spenotka",
+            "avatar": "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/687918cbe00784e6ee48f31ccced6985~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=636e4ef7&x-expires=1796302800&x-signature=tIxnN%2Fjh83XEyEEGnpLVUstRMnM%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7492305322424714030",
+          "text": "What’s a good platform I can practice coding on?",
+          "created_at": "2025-04-12T06:12:27+00:00",
+          "create_time_unix": 1744438347,
+          "likes": 26,
+          "reply_count": 17,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "165004151075147776",
+            "username": "fw.pix",
+            "nickname": "Dylan🃏",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/887e21aaae247f4d2d915cb1dbc48083~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=c9912763&x-expires=1796302800&x-signature=yDUFKxShIXAb4MfHCl64kfjLjbc%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7252994791721747227",
+          "text": "this program is not safe to use for generating passwords",
+          "created_at": "2023-07-07T08:45:06+00:00",
+          "create_time_unix": 1688719506,
+          "likes": 6,
+          "reply_count": 2,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7173033352462402566",
+            "username": "flavius393",
+            "nickname": "Flavius",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/271520b5d27545495a59120f95133e63~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=299f23e6&x-expires=1796302800&x-signature=xmtjS0vPhwJLPa%2B%2F7vnZqsfTf3Y%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7273339102591419182",
+          "text": "How long did it take for you to remember the elements? I’m still fresh so excuse me if that doesn’t make sense",
+          "created_at": "2023-08-31T04:31:03+00:00",
+          "create_time_unix": 1693456263,
+          "likes": 6,
+          "reply_count": 11,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7011353093355963398",
+            "username": "rob_themech",
+            "nickname": "Rob_TheMech",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/786d2e4c99885c9170f88cfe04bbb419~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=0690cba5&x-expires=1796302800&x-signature=9DaI%2Bd19h0bOPM2ZMofbkYu5xow%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7557347677404775198",
+          "text": "I just ran it and I copied exactly what u did and it says there was an incident in line 7",
+          "created_at": "2025-10-04T12:49:35+00:00",
+          "create_time_unix": 1759582175,
+          "likes": 5,
+          "reply_count": 4,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7527730916513874999",
+            "username": "gamer245_a.c",
+            "nickname": "Gamer_A.C ₉⁹₉",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/f5b93b43c0427d26a0b39f39de76f533~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=729615a3&x-expires=1796302800&x-signature=uwMflhx4IUJWR1tA7%2FKZTaJ52y4%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7253735269731926790",
+          "text": "what if i want the password to contain uppercase letters?",
+          "created_at": "2023-07-09T08:37:56+00:00",
+          "create_time_unix": 1688891876,
+          "likes": 7,
+          "reply_count": 1,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7130293712341533701",
+            "username": "allamaly410",
+            "nickname": "allamaly",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/7151550130901450757~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=33143abc&x-expires=1796302800&x-signature=M1kSK99bRFHlfqVd%2Fg5nr%2B7rg6k%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7280242031686451973",
+          "text": "what is the app?",
+          "created_at": "2023-09-18T18:57:35+00:00",
+          "create_time_unix": 1695063455,
+          "likes": 3,
+          "reply_count": 3,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "6813836800612860934",
+            "username": "yassin.elomda",
+            "nickname": "ي",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/896c283b8a808cec22b0322c16aa1303~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=1e34ef94&x-expires=1796302800&x-signature=ziDS%2FC5CmFTJ0F%2FKSX%2FeSvM4c1A%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7253668210954896133",
+          "text": "what app use you",
+          "created_at": "2023-07-09T04:17:28+00:00",
+          "create_time_unix": 1688876248,
+          "likes": 9,
+          "reply_count": 1,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "6780988146500731906",
+            "username": "ganara.patrick",
+            "nickname": "John Patrick Ganara",
+            "avatar": "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/cba5d86582fe77ad94fc5e73d5986d0a~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=d9bf060c&x-expires=1796302800&x-signature=iVQNZdjLh603cG9wL5jREJBIB2Y%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7376051709087564590",
+          "text": "What website are you running this on I’m trying to learn python and don’t know where to start",
+          "created_at": "2024-06-02T23:28:07+00:00",
+          "create_time_unix": 1717370887,
+          "likes": 1,
+          "reply_count": 2,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7069118882385675310",
+            "username": ".roy_g",
+            "nickname": "CHASE🏜️🌵",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/182bda53bb46d19d75b86e466e4608f3~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=74bc67be&x-expires=1796302800&x-signature=M2qYeyJvsLBw4z6Pg%2B%2BzgsselK0%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "7325833401531895072",
+      "url": "https://www.tiktok.com/@pythonblyat5/video/7325833401531895072",
+      "description": "Python blyat! #pythonteacher #pythonprogramming #trending #codingmemes #programming #coding #viral ",
+      "created_at": "2024-01-19T15:35:11+00:00",
+      "create_time_unix": 1705678511,
+      "author": {
+        "id": "7283258367568086049",
+        "username": "pythonblyat5",
+        "nickname": "pythonblyat",
+        "verified": false,
+        "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/32a0b22ae447c2dd99380483a0fac6a3~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=10399&refresh_token=93cdb4fd&x-expires=1796389200&x-signature=M6c5fVzJ88hg7NbZLj06U40paZc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "signature": "",
+        "sec_uid": "MS4wLjABAAAAyEaglTe5vpes1nBuDWzSBW55BpJLinzU-6904AeL4xG4q-S6r16TGwWGnhF3YOux"
+      },
+      "author_stats": {
+        "followingCount": 0,
+        "followerCount": 371400,
+        "heartCount": 7400000,
+        "videoCount": 320,
+        "diggCount": 0,
+        "heart": 7400000,
+        "friendCount": 0
+      },
+      "stats": {
+        "plays": 539000,
+        "likes": 39300,
+        "comments": 234,
+        "shares": 4130,
+        "saves": 6805,
+        "reposts": 0
+      },
+      "media": {
+        "cover": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/cfee013531e44b2d89ca568db6909016_1705678513~tplv-tiktokx-origin.image?dr=10395&x-expires=1796389200&x-signature=dbNTgNm5EPpCyblOVTHlc3iwlFY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "origin_cover": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/51a1df48a3d64ba28f9e98a203be77df_1705678514~tplv-tiktokx-origin.image?dr=10395&x-expires=1796389200&x-signature=UsRC5uDDDbIcV9bRxneMsge1hEU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "dynamic_cover": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/0372eae5b10741d28458b24ef614a53e_1705678514~tplv-tiktokx-origin.image?dr=10395&x-expires=1796389200&x-signature=sbYGK35s2mM0Cs154hdh2T6oTkM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "play_url": "https://v16-webapp-prime.tiktok.com/video/tos/useast2a/tos-useast2a-ve-68c810-euttp/ooWJJX8IQh6AgKVuSq8ypbbAjkbfLMeUGeduEf/?a=1988&bti=ODszNWYuMDE6&&bt=106&ft=-Csk_mBPPD12NjajcY-Ux7K5hY3W3wv25HcAp&mime_type=video_mp4&rc=Ozc8OTczZTM8Mzk6OzZmZ0BpamtkcnM5cm08cDMzZjczM0A0Y2IzLmNjNV8xLi81MTReYSMzX280MmRjYGlgLS1kMWNzcw%3D%3D&expire=1796392537&l=20261202135421FB07738F7FF46B39690F&ply_type=2&policy=2&signature=b4ecd33255b2e2db886767a762b34c9e&tk=tt_chain_token&btag=e00090000",
+        "download_url": "https://v16-webapp-prime.tiktok.com/video/tos/useast2a/tos-useast2a-ve-68c811-euttp/osLeeDVebEEgSAXjJGXRNXpAEVIqgw8NfyLMQ0/?a=1988&bti=ODszNWYuMDE6&&bt=134&ft=-Csk_mBPPD12NjajcY-Ux7K5hY3W3wv25HcAp&mime_type=video_mp4&rc=OTc0NTpmZTY0NTllOThlNkBpamtkcnM5cm08cDMzZjczM0BjMl4zMjNfNmAxMl5hNGMwYSMzX280MmRjYGlgLS1kMWNzcw%3D%3D&expire=1796392537&l=20261202135421FB07738F7FF46B39690F&ply_type=2&policy=2&signature=a7f442c910ff4d285b785aab9cfd2745&tk=tt_chain_token&btag=e00090000",
+        "duration_sec": 75,
+        "width": 576,
+        "height": 1024,
+        "ratio": "540p",
+        "image_post": null
+      },
+      "music": {
+        "id": "7325833420842863392",
+        "title": "original sound",
+        "author": "pythonblyat",
+        "original": true,
+        "play_url": "https://v16-webapp-prime.tiktok.com/video/tos/no1a/tos-no1a-ve-2370c710-no/oMpBBFxfKq7lFDC5IarjJlADQElUPbQGieqrMJ/?a=1988&bti=ODszNWYuMDE6&&bt=125&ft=GNDpcInz7ThEAH9VXq8Zmo&mime_type=audio_mpeg&rc=N2Y4aTVoZTVkZjs2ZTdkNkBpajNyanY5cmY8cDMzZjU8M0BjYl8vMmEwNV4xYC0tMS0xYSNlXm9sMmRjYWlgLS1kMWNzcw%3D%3D&expire=1796223335&l=20261202135421FB07738F7FF46B39690F&ply_type=3&policy=3&signature=2e3f55ca0bc879f7e5b7b72dc99c20b1&tk=0&btag=e00090000"
+      },
+      "hashtags": [
+        "pythonteacher",
+        "pythonprogramming",
+        "trending",
+        "codingmemes",
+        "programming",
+        "coding",
+        "viral"
+      ],
+      "challenges": [
+        "pythonteacher",
+        "pythonprogramming",
+        "trending",
+        "codingmemes",
+        "programming",
+        "coding",
+        "viral"
+      ],
+      "location": null,
+      "is_ad": false,
+      "duet_enabled": true,
+      "stitch_enabled": true,
+      "comments_meta": {
+        "total": 234,
+        "has_more": true
+      },
+      "comments": [
+        {
+          "comment_id": "7328478394752484128",
+          "text": "How to download it?What is it Called?",
+          "created_at": "2024-01-26T18:39:36+00:00",
+          "create_time_unix": 1706294376,
+          "likes": 3,
+          "reply_count": 2,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7143540135921009670",
+            "username": "anonymous__777__",
+            "nickname": "🏔️",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/7e5ef1bc3a9385e7eab52872671475b1~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=5a62e01b&x-expires=1796302800&x-signature=LL0a1%2BQHb1ewvGuPp2VFDojAQcc%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7325836992519537415",
+          "text": "автор а пайтон тяжело учить?",
+          "created_at": "2024-01-19T15:49:13+00:00",
+          "create_time_unix": 1705679353,
+          "likes": 406,
+          "reply_count": 11,
+          "is_author_liked": false,
+          "language": "ru",
+          "author": {
+            "id": "7176344187633157122",
+            "username": "sanyk_05",
+            "nickname": "sanyk",
+            "avatar": "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/ef688d952565cc039af019fdf0fb03d0~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=184130be&x-expires=1796302800&x-signature=w%2B%2FWQ0iRCmk3%2ByabWEbih%2F0%2BnRI%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7345388806223545089",
+          "text": "для чего питон учить",
+          "created_at": "2024-03-12T08:20:29+00:00",
+          "create_time_unix": 1710231629,
+          "likes": 0,
+          "reply_count": 1,
+          "is_author_liked": false,
+          "language": "ru",
+          "author": {
+            "id": "6967989598929224706",
+            "username": "kornejan",
+            "nickname": "Корнеплод",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/8848f512f7e70d15d8d0992e1b9a1c36~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=e4c217cd&x-expires=1796302800&x-signature=rHPiDSo%2Bd%2Bkv2mmSQbKsBFq8ddA%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7328589777329685281",
+          "text": "why is this actually helping me learn python",
+          "created_at": "2024-01-27T01:55:14+00:00",
+          "create_time_unix": 1706320514,
+          "likes": 50,
+          "reply_count": 1,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "6928170833904174085",
+            "username": "mindofaman0",
+            "nickname": "Sunnie&Daisy",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/8d9d7a35e91973d9b8b9727929b2949f~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=ae8e22c8&x-expires=1796302800&x-signature=CpECP8r2N1Op6LOk%2Fv7hRIDPxBM%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7336008762613908229",
+          "text": "I don't speak russian but for any reason, i learnt to reverse and put out items from a list in python",
+          "created_at": "2024-02-16T01:40:56+00:00",
+          "create_time_unix": 1708047656,
+          "likes": 130,
+          "reply_count": 1,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "6837233893877449734",
+            "username": "ichiro1020",
+            "nickname": "Ichiro ☯",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/d91031c6c068186f1312919cc3cc2658~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=b428025f&x-expires=1796302800&x-signature=BDbZk4G0dlO6ppxyUS%2FU5g7TOOI%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7474250394450133782",
+          "text": "didn't understand a word of that but now I can reverse python code 🙏😭",
+          "created_at": "2025-02-22T14:29:24+00:00",
+          "create_time_unix": 1740234564,
+          "likes": 15,
+          "reply_count": 1,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7120571303191020550",
+            "username": "dokaebk",
+            "nickname": "່",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/27e62ea5dc88df8ea6f78e959efca2cd~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=e8cf467b&x-expires=1796302800&x-signature=8woMu7elq%2BQ1xuewH3jiSOmDiZE%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7344139889821418282",
+          "text": "Microsoft hire this man",
+          "created_at": "2024-03-08T23:34:01+00:00",
+          "create_time_unix": 1709940841,
+          "likes": 95,
+          "reply_count": 1,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "6920459599662597126",
+            "username": "dukenuke135",
+            "nickname": "Dukenuke113355",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/fbff0a93dbe155a24432ca0c46382d5c~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=0ace9990&x-expires=1796302800&x-signature=UU%2FlQbVBmMQZRxeMRsRf0cuXvFU%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7325932135221576481",
+          "text": "You’re so funny senpai hehe!! >.<",
+          "created_at": "2024-01-19T21:58:33+00:00",
+          "create_time_unix": 1705701513,
+          "likes": 87,
+          "reply_count": 3,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7325877505334805536",
+            "username": "nooneishere..e",
+            "nickname": "secret account",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/944270d41282c42bd45c40b705907e81~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=321342d2&x-expires=1796302800&x-signature=XJ%2F5%2FbvfmyVyA9xx55QFGCsA770%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7342359546217710379",
+          "text": "I can’t understand anything but it feels important",
+          "created_at": "2024-03-04T04:25:11+00:00",
+          "create_time_unix": 1709526311,
+          "likes": 3,
+          "reply_count": 1,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7141836892001993771",
+            "username": "jerry_pickles_the_fifth",
+            "nickname": "terry tickler",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/6f1ef478b000002839bebe51bc207b5b~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=593eb754&x-expires=1796302800&x-signature=Vhn1D92padVzlXDJ%2FH%2Bz2KJfceQ%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7343129916001420075",
+          "text": "Nah this actually taught me something 💀",
+          "created_at": "2024-03-06T06:14:59+00:00",
+          "create_time_unix": 1709705699,
+          "likes": 6,
+          "reply_count": 1,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "6810573291158914054",
+            "username": "nix.bell",
+            "nickname": "Bells",
+            "avatar": "https://p19-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/8c00b1f11cb7c9e7a4b311ea56c0bae8~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=6bb98fcb&x-expires=1796302800&x-signature=Sh0TMGV7p8anR1n3H6PdrUYB1oU%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7333273607688372997",
+          "text": "а что такое реверс я токо начал учить пайтон?",
+          "created_at": "2024-02-08T16:47:06+00:00",
+          "create_time_unix": 1707410826,
+          "likes": 1,
+          "reply_count": 2,
+          "is_author_liked": false,
+          "language": "ru",
+          "author": {
+            "id": "6924379928741905414",
+            "username": "teplachock",
+            "nickname": "Всемирно неизвестный",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/10895ec7adc49843df3b5500c2e9a1ef~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=db8eee3a&x-expires=1796302800&x-signature=9Ys8C3cV7YT5RoKjW63hoPSk1%2Fg%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7419378632398783265",
+          "text": "bim boum bam bam is actually a great technique",
+          "created_at": "2024-09-27T17:38:28+00:00",
+          "create_time_unix": 1727458708,
+          "likes": 18,
+          "reply_count": 0,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "6836075152898393093",
+            "username": "tobi__sb",
+            "nickname": "Tobi",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/008bb5d0776e17621f940d3feedf2110~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=bf251ac7&x-expires=1796302800&x-signature=5U%2FEZe6j1KK8rl13CLudMy%2BpqYo%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7332192152065409825",
+          "text": "pk je suis la ?",
+          "created_at": "2024-02-05T18:50:35+00:00",
+          "create_time_unix": 1707159035,
+          "likes": 1,
+          "reply_count": 1,
+          "is_author_liked": false,
+          "language": "fr",
+          "author": {
+            "id": "7062068648990573573",
+            "username": "vxofly",
+            "nickname": ".🎧.",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/d09805ff235c805e86c9eea59c5630b7~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=257c88da&x-expires=1796302800&x-signature=lP4p6U14tESzErCayoEfc7XoxyI%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7695884280720311062",
+          "text": "",
+          "created_at": "2026-10-12T21:33:13+00:00",
+          "create_time_unix": 1791840793,
+          "likes": 0,
+          "reply_count": 0,
+          "is_author_liked": false,
+          "language": "un",
+          "author": {
+            "id": "6890172923500413958",
+            "username": "fedhim2",
+            "nickname": "Fed Him",
+            "avatar": "https://sf16-passport-va.ibytedtos.com/img/user-avatar-musically/0d8c564ab867923760269c9bd9d052fc~120x256.image"
+          }
+        },
+        {
+          "comment_id": "7326263489889714950",
+          "text": "please make a long video of you talking english",
+          "created_at": "2024-01-20T19:24:20+00:00",
+          "create_time_unix": 1705778660,
+          "likes": 4,
+          "reply_count": 0,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "6783002888430175238",
+            "username": "usernotknown919",
+            "nickname": "god",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/ea0497cdf170671e1d50add864902d0b~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=89615a96&x-expires=1796302800&x-signature=cVnWt4QyiMzdbn6eHZV5QUXbEt0%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7534104931382690582",
+          "text": "Why am i actually learning from this man",
+          "created_at": "2025-08-02T21:35:17+00:00",
+          "create_time_unix": 1754170517,
+          "likes": 0,
+          "reply_count": 0,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7472068449377846305",
+            "username": "raverr17",
+            "nickname": "Rave",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/87676b309e78743c5ff4e00806b188e4~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=dc60007f&x-expires=1796302800&x-signature=%2BDfPxNFoMW3fLdC3imhFQcU%2BpE0%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7336240978015896362",
+          "text": "the way this is actually rlly helpful",
+          "created_at": "2024-02-16T16:42:10+00:00",
+          "create_time_unix": 1708101730,
+          "likes": 0,
+          "reply_count": 0,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "6882138189554074629",
+            "username": "borgortoes",
+            "nickname": "dara",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/0e302ff3598bb6cb1ad6414fb464c2e5~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=ecc2e832&x-expires=1796302800&x-signature=nAYRbYS93k%2B8jskbVjUyznW3QuM%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7354756087016866590",
+          "text": "i can’t understand what he’s saying but i understand",
+          "created_at": "2024-04-06T14:10:15+00:00",
+          "create_time_unix": 1712412615,
+          "likes": 0,
+          "reply_count": 0,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "6783511643323778053",
+            "username": "jacob_gibbons44",
+            "nickname": "jacob_gibbons44",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/7331109099851612165~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=408e8498&x-expires=1796302800&x-signature=7AX%2F66o4wk96J7ffr6XKGvgBEjw%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "7666133242302516501",
+      "url": "https://www.tiktok.com/@dev_conie/video/7666133242302516501",
+      "description": "python cheat sheets summarized in 60 seconds🧑‍💻😍 keep learning 🧑‍💻 #creatorsearchinsights #freelancewebdeveloper #howtostartcoding #codingtiktok #programming @Python Programming @Dev_connie @Python @WebDeveloper ",
+      "created_at": "2026-07-24T16:32:23+00:00",
+      "create_time_unix": 1784910743,
+      "author": {
+        "id": "7385162736961979397",
+        "username": "dev_conie",
+        "nickname": "@PythonHacks",
+        "verified": false,
+        "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/24b374d6c12784f9de0e59ca7281a433~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=10399&refresh_token=a2c1a8c9&x-expires=1796389200&x-signature=3%2F21%2FQlXsTYdh9pndCh4Us%2Fw5p4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "signature": "FullStack Dev | Building Backend & Frontend\n Code tips, tutorials & real-world projects\n🤝 Open for work & collabs 📩 👇\n\nEmail:coniedigitalsolutions@gmail.com",
+        "sec_uid": "MS4wLjABAAAAqNMwklHZgpUhv-bJrTl6IJSTdPzqxH_BDucX6vkDSWEF_X4tZ7FR6brO8RS43MS3"
+      },
+      "author_stats": {
+        "followingCount": 8,
+        "followerCount": 8228,
+        "heartCount": 72200,
+        "videoCount": 139,
+        "diggCount": 812,
+        "heart": 72200,
+        "friendCount": 0
+      },
+      "stats": {
+        "plays": 508900,
+        "likes": 37600,
+        "comments": 3,
+        "shares": 2228,
+        "saves": 22333,
+        "reposts": 0
+      },
+      "media": {
+        "cover": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/o4XwEJkNAYmCc0q1IMcAAj0S5iIDEBijbNKMfB~tplv-tiktokx-origin.image?dr=10395&x-expires=1796389200&x-signature=iLjEghBodFUQ%2BuY9IunNuyTbxug%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "origin_cover": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oUxMqINIB0nmcAkJwif5AgB9jiYEo1AC20cITj~tplv-tiktokx-origin.image?dr=10395&x-expires=1796389200&x-signature=y0job7hgFPe%2BXGLoIeHQXbJF9O4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "dynamic_cover": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oIjc0iAIqB1pM0CmkwGEA55jIfJNYkAiZ0IccC~tplv-tiktokx-origin.image?dr=10395&x-expires=1796389200&x-signature=ZFLfgZ7P8N6CUYUYWz43MBxI%2B0g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "play_url": "https://v16-webapp-prime.tiktok.com/video/tos/alisg/tos-alisg-ve-0068c800-sg/oEBJENcfI1isBqA9A0BjjmicK66MwA0IYNkMEC/?a=1988&bti=ODszNWYuMDE6&&bt=120&ft=-Csk_mBPPD12NjajcY-Ux7K5hY3W3wv25HcAp&mime_type=video_mp4&rc=Omg0PGc6Mzw5NjVpZDVkNEBpMzxsNG45cjlzPDMzODczNEBiNF8zYTAwXi4xNGMxNTUtYSNiMzNgMmRzM2VhLS1kMTFzcw%3D%3D&expire=1796392467&l=20261202135421FB07738F7FF46B39690F&ply_type=2&policy=2&signature=86937ccfc239cdaff450f4b4d4f5838b&tk=tt_chain_token&btag=e000b0000",
+        "download_url": "https://v16-webapp-prime.tiktok.com/video/tos/alisg/tos-alisg-pve-0037c001/o4wGjic01A1JkJN0ABAdBNHMiCmIqEfI6CEYjc/?a=1988&bti=ODszNWYuMDE6&&bt=213&eid=20480&ft=-Csk_mBPPD12NjajcY-Ux7K5hY3W3wv25HcAp&mime_type=video_mp4&rc=aWRnODQ6Nmk4ODU2NGg1ZUBpMzxsNG45cjlzPDMzODczNEAuNWFjLjReXmIxLS4wNi1gYSNiMzNgMmRzM2VhLS1kMTFzcw%3D%3D&expire=1796392467&l=20261202135421FB07738F7FF46B39690F&ply_type=2&policy=2&signature=5457904b2afcf09b0bfa2ca08de9a4f5&tk=tt_chain_token&btag=e000b0000",
+        "duration_sec": 5,
+        "width": 576,
+        "height": 1024,
+        "ratio": "540p",
+        "image_post": null
+      },
+      "music": {
+        "id": "7666133270324644609",
+        "title": "original sound",
+        "author": "@PythonHacks",
+        "original": true,
+        "play_url": "https://v16-webapp-prime.tiktok.com/video/tos/alisg/tos-alisg-v-27dcd7/okC5PDYrMCQZVFBUfBQEjCOOsISJgaFTqsBVaf/?a=1988&bti=ODszNWYuMDE6&&bt=125&ft=GNDpcInz7ThEAH9VXq8Zmo&mime_type=audio_mpeg&rc=ZTtlZTlkZjw3NGc2aGkzaUBpMzhmb3k5cjlzPDMzODU8NEAxMjItYGNeNjMxXzUzXzAxYSNhMV5eMmRjNGVhLS1kMS1zcw%3D%3D&expire=1796223265&l=20261202135421FB07738F7FF46B39690F&ply_type=3&policy=3&signature=fb6a9cf204433a332fe2d6cbabedf0da&tk=0&btag=e000b0000"
+      },
+      "hashtags": [
+        "creatorsearchinsights",
+        "freelancewebdeveloper",
+        "howtostartcoding",
+        "codingtiktok",
+        "programming"
+      ],
+      "challenges": [
+        "creatorsearchinsights",
+        "freelancewebdeveloper",
+        "howtostartcoding",
+        "codingtiktok",
+        "programming"
+      ],
+      "location": null,
+      "is_ad": false,
+      "duet_enabled": true,
+      "stitch_enabled": true,
+      "comments_meta": {
+        "total": 3,
+        "has_more": false
+      },
+      "comments": [
+        {
+          "comment_id": "7667136442619708182",
+          "text": "Thanks",
+          "created_at": "2026-07-27T09:25:43+00:00",
+          "create_time_unix": 1785144343,
+          "likes": 18,
+          "reply_count": 0,
+          "is_author_liked": true,
+          "language": "en",
+          "author": {
+            "id": "7311783499995022369",
+            "username": "imbuggin21",
+            "nickname": "Buggy",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/d8043becb5be26b2fb47403f2d6d8884~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=719d75f0&x-expires=1796302800&x-signature=yzbUeI2Un7oHvzqsImFm74T5HfE%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7667969480827798293",
+          "text": "❤️❤️❤️",
+          "created_at": "2026-07-29T15:18:02+00:00",
+          "create_time_unix": 1785338282,
+          "likes": 10,
+          "reply_count": 0,
+          "is_author_liked": true,
+          "language": "un",
+          "author": {
+            "id": "7660124249886245896",
+            "username": "rcmafia3",
+            "nickname": "R C Prem Hero🐉",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/d7a6f9b57901bd220852774d37f7500a~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=2e0c1cce&x-expires=1796302800&x-signature=Hx8OqV4%2BvtOuM5VZA4l40ecCBKs%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7666282882528477972",
+          "text": "🥰🥰🥰",
+          "created_at": "2026-07-25T02:13:13+00:00",
+          "create_time_unix": 1784945593,
+          "likes": 12,
+          "reply_count": 0,
+          "is_author_liked": true,
+          "language": "un",
+          "author": {
+            "id": "6894481321990964226",
+            "username": "mrkokozaw304",
+            "nickname": "mrzawgyi (official account)",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/fec008e6c1c833c360e18d8ce3e0fb14~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=e6b2a75f&x-expires=1796302800&x-signature=FaIo0KqpqmedZIcjbkTr76PeESQ%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "7704404332610964758",
+      "url": "https://www.tiktok.com/@thephdstudent/video/7704404332610964758",
+      "description": "Let's learn how to code in Python for FREE together! 👩🏽‍💻💗 Bringing back my Learn to Code for FREE series with one of my favourite platforms for learning Python! ✨ COURSE DETAILS ✨ 💡 Name: Python by Kaggle Learn 💡 Contents: Learn Python fundamentals, including functions, loops, lists and working with libraries, with interactive coding exercises to practise along the way! 💡 Length: Approximately 5 hours 💡 Cost: Completely FREE! I'll be sharing lots more free coding courses and resources, so save this for later! 💕 ☁️ Have you used Kaggle before? Or is there another free coding platform you'd recommend? #learntocode #python #codingtiktok  #programming #pythonprogramming  ",
+      "created_at": "2026-11-04T19:43:48+00:00",
+      "create_time_unix": 1793821428,
+      "author": {
+        "id": "6946889602012201990",
+        "username": "thephdstudent",
+        "nickname": "Dr. Annabelle | tech & coding✨",
+        "verified": false,
+        "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/2256d828694bd8b952eafb8bacffe111~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=10399&refresh_token=a896aef4&x-expires=1796389200&x-signature=lTdNwdflVkWz1izJeNuBpnqtFQ4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "signature": "your coding & PhD bestie\n💻🤍🎓\ntech, tips & study motivation\nIG@thephdstudent",
+        "sec_uid": "MS4wLjABAAAA6bVsa-JEC40Xigc0p7RpZS_YhuMEroIXEgno0WQOPE8IqLY2gJ0c7fw5gFhm-b1c"
+      },
+      "author_stats": {
+        "followingCount": 152,
+        "followerCount": 131600,
+        "heartCount": 3100000,
+        "videoCount": 623,
+        "diggCount": 17100,
+        "heart": 3100000,
+        "friendCount": 0
+      },
+      "stats": {
+        "plays": 83400,
+        "likes": 12200,
+        "comments": 111,
+        "shares": 918,
+        "saves": 9362,
+        "reposts": 0
+      },
+      "media": {
+        "cover": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o0rguArCIIUAvSPfwDEADwB1AsciiC5cBwHVid~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oUgGV1AMFalxIFM0eTXLoJAAIOIeuTAQFAeLjK.image?dr=10393&x-expires=1796389200&x-signature=TpxCxmRUWAlOsm0qDismvnIwu%2B0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "origin_cover": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEBLRHDi6X4fmLsZr2FWkblEBl2FIEqeFIgAvw~tplv-tiktokx-origin.image?dr=10395&x-expires=1796389200&x-signature=kPwNsh1KPUZHqHT5v0DCtutwlT0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "dynamic_cover": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o0rguArCIIUAvSPfwDEADwB1AsciiC5cBwHVid~tplv-tiktokx-origin.image?dr=10395&x-expires=1796389200&x-signature=xlcVbWA0YOawfJyMi0wivP0NDtM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "play_url": "https://v16-webapp-prime.tiktok.com/video/tos/no1a/tos-no1a-ve-0068c001-no/oAi4qFE2mQDegZAlIOHEBDWrlkFwR6wEuDA2fa/?a=1988&bti=ODszNWYuMDE6&&bt=933&ft=-Csk_mBPPD12NjajcY-Ux7K5hY3W3wv25HcAp&mime_type=video_mp4&rc=M2RkOjU1MzNkPGc2PDtmNUBpamptbHU5cjxyZTMzbzczNUBhNi1fXzViNWIxL2FgYzMyYSNmcW1hMmRjZ2lhLS1kMTFzcw%3D%3D&expire=1796392491&l=20261202135421FB07738F7FF46B39690F&ply_type=2&policy=2&signature=6927a388f867cf4ec19560350f182b41&tk=tt_chain_token&btag=e00088000",
+        "download_url": null,
+        "duration_sec": 29,
+        "width": 576,
+        "height": 1024,
+        "ratio": "540p",
+        "image_post": null
+      },
+      "music": {
+        "id": "7392258120754513936",
+        "title": "Nigth",
+        "author": "igor g",
+        "original": false,
+        "play_url": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/oQA3ZvsQMiprAYWkPa85CWwUBDwWOPTYkUILi"
+      },
+      "hashtags": [
+        "learntocode",
+        "python",
+        "codingtiktok",
+        "programming",
+        "pythonprogramming"
+      ],
+      "challenges": [
+        "learntocode",
+        "python",
+        "codingtiktok",
+        "programming",
+        "pythonprogramming"
+      ],
+      "location": null,
+      "is_ad": false,
+      "duet_enabled": true,
+      "stitch_enabled": true,
+      "comments_meta": {
+        "total": 111,
+        "has_more": true
+      },
+      "comments": [
+        {
+          "comment_id": "7704441563791688480",
+          "text": "i am from holland",
+          "created_at": "2026-11-04T22:08:34+00:00",
+          "create_time_unix": 1793830114,
+          "likes": 4,
+          "reply_count": 3,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7260995413029012506",
+            "username": "codemaker24",
+            "nickname": "code maker",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/6ad8afd480fffaf9d48f593cfbaf32e2~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=eb89a802&x-expires=1796302800&x-signature=f88Qru9asOQtpsWNzzEw3J1VyJk%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7707975651319350036",
+          "text": "I have 0 knowledge of programming, what do recommend for me?",
+          "created_at": "2026-11-14T10:42:30+00:00",
+          "create_time_unix": 1794652950,
+          "likes": 6,
+          "reply_count": 2,
+          "is_author_liked": true,
+          "language": "en",
+          "author": {
+            "id": "6987432001662338054",
+            "username": "yonaseku",
+            "nickname": "Yoni maraki",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/a755c0bc3f42dd0e7340c06f21a28001~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=b54a2564&x-expires=1796302800&x-signature=G9SqZ4HcPqhZuwr%2BzBMW3y%2FBq7Y%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7712186222487978785",
+          "text": "Can I do this on iPad???",
+          "created_at": "2026-11-25T19:01:59+00:00",
+          "create_time_unix": 1795633319,
+          "likes": 7,
+          "reply_count": 6,
+          "is_author_liked": true,
+          "language": "en",
+          "author": {
+            "id": "7421562837635613728",
+            "username": "ilenia09.12",
+            "nickname": "𝒾𝓁𝑒𝓃𝒾𝒶 ౨ৎ",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/0b2279357751eab93ac977f2ec7ca17f~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=68c405d8&x-expires=1796302800&x-signature=%2Bf7Q1Suyw5cmDSn3oG9CFN5KYjM%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7704777060615537422",
+          "text": "I need to really sit and get in a class !!! I love this.",
+          "created_at": "2026-11-05T19:51:13+00:00",
+          "create_time_unix": 1793908273,
+          "likes": 14,
+          "reply_count": 4,
+          "is_author_liked": true,
+          "language": "en",
+          "author": {
+            "id": "6929574312144471046",
+            "username": "nickyminuit",
+            "nickname": "Nicky Minuit",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/e47279ea286e724f98a03a606be44328~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=bbe292d9&x-expires=1796302800&x-signature=GGHacD4BU93AEVTF8nWPkP2Qzyw%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7708864720316859156",
+          "text": "Is there a free one for DevOps?",
+          "created_at": "2026-11-16T20:15:03+00:00",
+          "create_time_unix": 1794860103,
+          "likes": 9,
+          "reply_count": 3,
+          "is_author_liked": true,
+          "language": "en",
+          "author": {
+            "id": "7325538058501473286",
+            "username": "omo_busolami",
+            "nickname": "ReshWille😍☢️",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/7d043e5b38006dc1b2f29b9add981a73~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=a029d2d7&x-expires=1796302800&x-signature=wnSo8cDA7BX7xTKbc9TXf%2BsR4ok%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7707822692636181300",
+          "text": "I'm trying to teach my self but I'm having a hard time any advice?",
+          "created_at": "2026-11-14T00:49:09+00:00",
+          "create_time_unix": 1794617349,
+          "likes": 3,
+          "reply_count": 1,
+          "is_author_liked": true,
+          "language": "en",
+          "author": {
+            "id": "7587500268498109496",
+            "username": "venomous.smile",
+            "nickname": "Venomous smile",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/cc446fcbddb775053f214b0f4562da42~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=2f190f0c&x-expires=1796302800&x-signature=cXBGzerWTDh6OiDpaosuct8dCJo%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7714004388008755976",
+          "text": "checking this out 🥰",
+          "created_at": "2026-11-30T16:37:01+00:00",
+          "create_time_unix": 1796056621,
+          "likes": 1,
+          "reply_count": 2,
+          "is_author_liked": true,
+          "language": "en",
+          "author": {
+            "id": "6932921498177504262",
+            "username": "rizamy_lily",
+            "nickname": "@Lily_Charles",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/29f875e362c677704b19bc13bb4e2b66~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=7c9165dd&x-expires=1796302800&x-signature=e3RvdSXlBvPSxKrkOOUYUgxPNUQ%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7714579593483027208",
+          "text": "is the certificate for free ?",
+          "created_at": "2026-12-02T05:49:09+00:00",
+          "create_time_unix": 1796190549,
+          "likes": 1,
+          "reply_count": 1,
+          "is_author_liked": true,
+          "language": "en",
+          "author": {
+            "id": "7290202363176453126",
+            "username": "luckycharm_87",
+            "nickname": "luckycharm_87",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/71361502a2d4a740adcbb758a0b8a9db~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=271d50a0&x-expires=1796302800&x-signature=Lf1JxhmEmYIqHxPpRAj3ieXkDnQ%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7706507426287223566",
+          "text": "Hey Dr. Annabelle👋 Your multi-device desk setup caught my eye — the TP03 tripod slots right into that workflow. want details?😃",
+          "created_at": "2026-11-10T11:46:07+00:00",
+          "create_time_unix": 1794311167,
+          "likes": 3,
+          "reply_count": 1,
+          "is_author_liked": true,
+          "language": "en",
+          "author": {
+            "id": "7198077589671183402",
+            "username": "omotongivejoy",
+            "nickname": "Omoton_Give Joy",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/4f2b3a068311fdc17833a43ed4871845~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=9091f861&x-expires=1796302800&x-signature=9wBpvnhORELJZaMEUdzuF1MUerE%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7714343681226621718",
+          "text": "Pls any suggestions for R language 🙏",
+          "created_at": "2026-12-01T14:33:55+00:00",
+          "create_time_unix": 1796135635,
+          "likes": 0,
+          "reply_count": 0,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7636303633554474017",
+            "username": "weezergeyser",
+            "nickname": "Kafkatwigs",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/d2aaa9da37318953c1c93775539f9518~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=fa3433d3&x-expires=1796302800&x-signature=lsEr0u%2B81Iua32pXAxY0ArxEkd4%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7704449420687966998",
+          "text": "kaggle as in kaggle datasets??? :o",
+          "created_at": "2026-11-04T22:39:35+00:00",
+          "create_time_unix": 1793831975,
+          "likes": 11,
+          "reply_count": 1,
+          "is_author_liked": true,
+          "language": "en",
+          "author": {
+            "id": "6737238272680346630",
+            "username": "erona.dev",
+            "nickname": "erona",
+            "avatar": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/461ee6c4d3901ba24aa04c89c397645f~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=f7e74e43&x-expires=1796302800&x-signature=plOshBHdfeiiBATMeSBO2FHqR4k%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7710012885431403282",
+          "text": "Is there one for C?😭",
+          "created_at": "2026-11-19T22:28:12+00:00",
+          "create_time_unix": 1795127292,
+          "likes": 1,
+          "reply_count": 1,
+          "is_author_liked": true,
+          "language": "en",
+          "author": {
+            "id": "7553019866165707787",
+            "username": "yhawbsolute",
+            "nickname": "YHXW",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/436b0cd3d44afd12af916b2bd888f6dd~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=8c2d6ec3&x-expires=1796302800&x-signature=mojshdJXSQab8zFzT37z%2BenFiO8%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7704439955322520342",
+          "text": "more of these please!",
+          "created_at": "2026-11-04T22:02:33+00:00",
+          "create_time_unix": 1793829753,
+          "likes": 119,
+          "reply_count": 1,
+          "is_author_liked": true,
+          "language": "en",
+          "author": {
+            "id": "7116572188693660677",
+            "username": "escanorgg",
+            "nickname": "Escanor",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/ed86b191d652e8e15d2836befc13846e~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=67c1fa27&x-expires=1796302800&x-signature=5ZcTNGB2D7pTLC1nGHp4eP609TA%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7712185226357736200",
+          "text": "My uni major isn’t cs and i’m learning python and web developement but I’m afraid that i’m wasting my time when i see ppl saying AI will take this job",
+          "created_at": "2026-11-25T18:57:47+00:00",
+          "create_time_unix": 1795633067,
+          "likes": 0,
+          "reply_count": 0,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7707722466831418388",
+            "username": "cellesetia",
+            "nickname": "𝓛𝓪𝓻𝓪",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/733e7e5f4fb5041ac63437c9872069ea~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=55ae87ae&x-expires=1796302800&x-signature=VTcU%2F%2FArMX3AST3pYYJbDInXsfo%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7712811990700589831",
+          "text": "plug us cyber security courses",
+          "created_at": "2026-11-27T11:30:02+00:00",
+          "create_time_unix": 1795779002,
+          "likes": 8,
+          "reply_count": 1,
+          "is_author_liked": true,
+          "language": "en",
+          "author": {
+            "id": "7406622146669970438",
+            "username": "keke_yagami",
+            "nickname": "keke_Yagami🧠",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/3b2c4489e9b1f7ef3dbbc08905016cba~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=8703ba01&x-expires=1796302800&x-signature=nIMCHB4o7yK5WnZeFJmHp2siyMQ%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7704406308976640790",
+          "text": "Thank u for this",
+          "created_at": "2026-11-04T19:51:45+00:00",
+          "create_time_unix": 1793821905,
+          "likes": 1,
+          "reply_count": 1,
+          "is_author_liked": true,
+          "language": "en",
+          "author": {
+            "id": "7063168292991435781",
+            "username": "rahanaaa.s",
+            "nickname": "Rahan",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/7063169147143716870~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=d18f4a91&x-expires=1796302800&x-signature=xJBxHyq2Q%2FNi9eH0clc9OE%2BMHUU%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7710270790335841057",
+          "text": "Thx ma'am",
+          "created_at": "2026-11-20T15:08:57+00:00",
+          "create_time_unix": 1795187337,
+          "likes": 1,
+          "reply_count": 1,
+          "is_author_liked": true,
+          "language": "en",
+          "author": {
+            "id": "7550380351878530070",
+            "username": "geo.travel87",
+            "nickname": "Geo Travel",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/3d188812925c2b2364407cdf0ba62b96~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=bf4061ef&x-expires=1796302800&x-signature=azwHVOiB2mwBJOGZhd3PfeTJDKs%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7707153955620979462",
+          "text": "Hello, do you have any tips for comp tests that are handwritten? Maybe how to know immediately what you need to write as your code to successfully answer the question quickly? I only have 45 minutes for my tests and they are 3 predict the output and 3 write a program questions. I've been struggling a lot in this class so any advice you have would be wonderful!",
+          "created_at": "2026-11-12T05:34:11+00:00",
+          "create_time_unix": 1794461651,
+          "likes": 1,
+          "reply_count": 1,
+          "is_author_liked": true,
+          "language": "en",
+          "author": {
+            "id": "7546066764372214792",
+            "username": "marydidyouknow0_0",
+            "nickname": "marygoround",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/ffc3ef5dc465c5bed02498ee311e088c~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=209a0e5e&x-expires=1796302800&x-signature=IvUJGSEjp6gzrtZx%2BM%2B%2B9q61Hao%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        },
+        {
+          "comment_id": "7713423842920530701",
+          "text": "You said free? So for a slow person? How long?",
+          "created_at": "2026-11-29T03:04:45+00:00",
+          "create_time_unix": 1795921485,
+          "likes": 1,
+          "reply_count": 0,
+          "is_author_liked": false,
+          "language": "en",
+          "author": {
+            "id": "7409153813745370154",
+            "username": "yeahidk750",
+            "nickname": "yeahidk",
+            "avatar": "https://p16-common-sign.tiktokcdn-eu.com/musically-maliva-obj/1594805258216454~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=4aebeca7&x-expires=1796302800&x-signature=b8E%2FO0AQ8pWJR57%2FpcGvQttPIpY%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+          }
+        }
+      ]
+    }
+  ]
+}

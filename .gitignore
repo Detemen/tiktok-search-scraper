@@ -1,0 +1,8 @@
+.venv/
+.browser-profile*/
+__pycache__/
+*.pyc
+run.log
+.DS_Store
+HANDOFF.md
+TZ.md
