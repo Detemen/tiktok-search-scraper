@@ -6,3 +6,4 @@ run.log
 .DS_Store
 HANDOFF.md
 TZ.md
+.pytest_cache/

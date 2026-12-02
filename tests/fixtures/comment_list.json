@@ -1,0 +1,337 @@
+{
+ "url": "https://www.tiktok.com/api/comment/list/?aweme_id=7670171700356680983",
+ "body": {
+  "alias_comment_deleted": false,
+  "cache_status": -1,
+  "comments": [
+   {
+    "allow_download_photo": false,
+    "author_pin": false,
+    "aweme_id": "7670171700356680983",
+    "cid": "7670619201258160898",
+    "collect_stat": 0,
+    "comment_language": "ro",
+    "comment_post_item_ids": null,
+    "content_type": 3,
+    "create_time": 1785955220,
+    "digg_count": 2,
+    "fold_status": -1,
+    "image_list": [
+     {
+      "crop_url": {
+       "height": 986,
+       "uri": "tos-no1a-i-jj85edgx6n-no/75473ae1241d4410a90659b0ad9f2595",
+       "url_list": [
+        "https://p16-comment-sign-no.tiktokcdn-eu.com/tos-no1a-i-jj85edgx6n-no/75473ae1241d4410a90659b0ad9f2595~tplv-jj85edgx6n-image-medium.image?dr=13024&refresh_token=5efea37f&x-expires=1798808400&x-signature=pmDgXf20ldnxZEGt3c3PSjndaDI%3D&t=67a6c45e&ps=a0626fcd&shp=ff37627b&shcp=ff37627b&idc=no1a",
+        "https://p19-comment-sign-no.tiktokcdn-eu.com/tos-no1a-i-jj85edgx6n-no/75473ae1241d4410a90659b0ad9f2595~tplv-jj85edgx6n-image-medium.image?dr=13024&refresh_token=21c85def&x-expires=1798808400&x-signature=jiqKZBR6JTbhE4PqaTfr%2BtEFHaU%3D&t=67a6c45e&ps=a0626fcd&shp=ff37627b&shcp=ff37627b&idc=no1a",
+        "https://p16-comment-sign-no.tiktokcdn-eu.com/tos-no1a-i-jj85edgx6n-no/75473ae1241d4410a90659b0ad9f2595~tplv-jj85edgx6n-image-medium.jpeg?dr=13024&refresh_token=6eef477f&x-expires=1798808400&x-signature=B6u6fxWrKXRCvkTID2TsLKivYwM%3D&t=67a6c45e&ps=a0626fcd&shp=ff37627b&shcp=ff37627b&idc=no1a"
+       ],
+       "url_prefix": null,
+       "width": 1585
+      },
+      "origin_url": {
+       "height": 986,
+       "uri": "tos-no1a-i-jj85edgx6n-no/75473ae1241d4410a90659b0ad9f2595",
+       "url_list": [
+        "https://p16-comment-sign-no.tiktokcdn-eu.com/tos-no1a-i-jj85edgx6n-no/75473ae1241d4410a90659b0ad9f2595~tplv-jj85edgx6n-image-origin.image?dr=13024&refresh_token=5f32b611&x-expires=1798808400&x-signature=PqHvrqDIOYgVDaJHAPUuG%2FVKtY0%3D&t=67a6c45e&ps=a0626fcd&shp=ff37627b&shcp=ff37627b&idc=no1a",
+        "https://p19-comment-sign-no.tiktokcdn-eu.com/tos-no1a-i-jj85edgx6n-no/75473ae1241d4410a90659b0ad9f2595~tplv-jj85edgx6n-image-origin.image?dr=13024&refresh_token=839bf0fc&x-expires=1798808400&x-signature=Xg8spi3gGPEfmcO8GqLjlykSPIg%3D&t=67a6c45e&ps=a0626fcd&shp=ff37627b&shcp=ff37627b&idc=no1a",
+        "https://p16-comment-sign-no.tiktokcdn-eu.com/tos-no1a-i-jj85edgx6n-no/75473ae1241d4410a90659b0ad9f2595~tplv-jj85edgx6n-image-origin.jpeg?dr=13024&refresh_token=21199e89&x-expires=1798808400&x-signature=87C2f1%2FzM7aVrtNm9PTZwN%2FC9NU%3D&t=67a6c45e&ps=a0626fcd&shp=ff37627b&shcp=ff37627b&idc=no1a"
+       ],
+       "url_prefix": null,
+       "width": 1585
+      },
+      "source": 0
+     }
+    ],
+    "is_author_digged": true,
+    "is_comment_translatable": true,
+    "is_high_purchase_intent": true,
+    "label_list": [
+     {
+      "text": "Liked by creator",
+      "type": 20
+     }
+    ],
+    "no_show": false,
+    "reply_comment": [
+     {
+      "allow_download_photo": false,
+      "author_pin": false,
+      "aweme_id": "7670171700356680983",
+      "cid": "7670619708862251798",
+      "collect_stat": 0,
+      "comment_language": "en",
+      "comment_post_item_ids": null,
+      "content_type": 1,
+      "create_time": 1785955349,
+      "digg_count": 0,
+      "fold_status": 0,
+      "image_list": null,
+      "is_author_digged": false,
+      "is_comment_translatable": true,
+      "is_high_purchase_intent": true,
+      "label_list": [
+       {
+        "text": "Creator",
+        "type": 1
+       }
+      ],
+      "label_text": "Creator",
+      "label_type": 1,
+      "no_show": false,
+      "reply_comment": null,
+      "reply_id": "7670619201258160898",
+      "reply_to_reply_id": "0",
+      "seeking_help_model_type": 0,
+      "service_id": "-1",
+      "share_info": {
+       "acl": {
+        "add_to_story_code": 0,
+        "code": 0,
+        "extra": "{}"
+       },
+       "desc": "zece_la_info’s comment: Frumos!!! Ce framework??",
+       "title": "Incepand de anul acesta, materia de clasa a 9-a la Informatica include limbajul de programare python asa ca in urmatoarea perioada voi posta mai multe tutoriale de python. Folosesc site-ul zecelainfo.ro - un site complet si extrem de util pentru elevii care isi doresc sa invete programare! Mult succes tuturor! #informatica #python #tutorial #programare #mateinfo ",
+       "url": "https://m.tiktok.com/v/7670171700356680983.html?_d=f70i62fbaj8i92&comment_author_id=7271985993799418913&preview_pb=0&share_comment_id=7670619708862251798&share_item_id=7670171700356680983&sharer_language=en&source=h5_m&u_code=0"
+      },
+      "status": 1,
+      "stick_position": 0,
+      "text": "Frumos!!! Ce framework??",
+      "text_extra": [],
+      "text_to_image_item_ids": null,
+      "thread_has_more": true,
+      "thread_id": 1,
+      "trans_btn_style": 0,
+      "translated_text_extra": null,
+      "update_reason": "pass",
+      "user": {
+       "account_labels": null,
+       "ad_cover_url": null,
+       "advance_feature_item_order": null,
+       "advanced_feature_info": null,
+       "avatar_thumb": {
+        "uri": "tos-no1a-avt-0068c001-no/7a9249b822753da49186a37b5bbb0ec5",
+        "url_list": [
+         "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/7a9249b822753da49186a37b5bbb0ec5~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=2cf23f63&x-expires=1796302800&x-signature=Um5Thsw%2FloeODncSxYvdR9QH%2BPc%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a",
+         "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/7a9249b822753da49186a37b5bbb0ec5~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=3e3c5310&x-expires=1796302800&x-signature=WiR%2BLycEkctYepyRj%2FwjgUsqMhI%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a",
+         "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/7a9249b822753da49186a37b5bbb0ec5~tplv-tiktokx-cropcenter:100:100.jpeg?dr=10399&refresh_token=ec1b7a78&x-expires=1796302800&x-signature=lCA9VvSOM1jY62BZ1%2B0bDfiC4ls%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+        ],
+        "url_prefix": null
+       },
+       "bold_fields": null,
+       "can_message_follow_status_list": null,
+       "can_set_geofencing": null,
+       "cha_list": null,
+       "cover_url": null,
+       "custom_verify": "",
+       "enterprise_verify_reason": "",
+       "events": null,
+       "followers_detail": null,
+       "geofencing": null,
+       "homepage_bottom_toast": null,
+       "item_list": null,
+       "mutual_relation_avatars": null,
+       "need_points": null,
+       "nickname": "zece_la_info",
+       "platform_sync_info": null,
+       "relative_users": null,
+       "search_highlight": null,
+       "sec_uid": "MS4wLjABAAAA3JtWKFufEVFUikmhL2EX8mDOWYF_hgbnPH-DWQgytYwm7YUpO_E24hMrA5AljeoQ",
+       "shield_edit_field_info": null,
+       "type_label": null,
+       "uid": "7271985993799418913",
+       "unique_id": "zece_la_info",
+       "user_profile_guide": null,
+       "user_tags": null,
+       "white_cover_url": null
+      },
+      "user_buried": false,
+      "user_digged": 0
+     }
+    ],
+    "reply_comment_total": 3,
+    "reply_id": "0",
+    "reply_to_reply_id": "0",
+    "seeking_help_model_type": 0,
+    "service_id": "0",
+    "share_info": {
+     "acl": {
+      "add_to_story_code": 0,
+      "code": 0,
+      "extra": "{}"
+     },
+     "desc": "Prisacariu Adrian530’s comment: Iată ce poate să facă Python!",
+     "title": "Incepand de anul acesta, materia de clasa a 9-a la Informatica include limbajul de programare python asa ca in urmatoarea perioada voi posta mai multe tutoriale de python. Folosesc site-ul zecelainfo.ro - un site complet si extrem de util pentru elevii care isi doresc sa invete programare! Mult succes tuturor! #informatica #python #tutorial #programare #mateinfo ",
+     "url": "https://m.tiktok.com/v/7670171700356680983.html?_d=f70i62fbaj8i92&comment_author_id=6911264917711356934&preview_pb=0&share_comment_id=7670619201258160898&share_item_id=7670171700356680983&sharer_language=en&source=h5_m&u_code=0"
+    },
+    "sort_extra_score": {
+     "reply_score": 7.5e-05,
+     "show_more_score": 0.287605
+    },
+    "sort_tags": "{\"author_digg\":1,\"author_reply\":1,\"fine_sort_main_queue\":1,\"rough_sort_search_queue\":1,\"top_list\":1}",
+    "status": 1,
+    "stick_position": 0,
+    "text": "Iată ce poate să facă Python!",
+    "text_extra": [],
+    "text_to_image_item_ids": null,
+    "thread_has_more": false,
+    "thread_id": 0,
+    "trans_btn_style": 1,
+    "translated_text_extra": null,
+    "update_reason": "pass",
+    "user": {
+     "account_labels": null,
+     "ad_cover_url": null,
+     "advance_feature_item_order": null,
+     "advanced_feature_info": null,
+     "avatar_thumb": {
+      "uri": "tos-maliva-avt-0068/7326251556317462533",
+      "url_list": [
+       "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/7326251556317462533~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=fbd87815&x-expires=1796302800&x-signature=Dmfj%2Bk%2F%2F9sLsc%2FE9Ek5V0E8ndAI%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a",
+       "https://p19-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/7326251556317462533~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=f3b6c690&x-expires=1796302800&x-signature=NM%2BgUsycoUz03MFKOe5VrJh6BEw%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a",
+       "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/7326251556317462533~tplv-tiktokx-cropcenter:100:100.jpeg?dr=10399&refresh_token=6a0d23b5&x-expires=1796302800&x-signature=VUvfYxgYcLOG6W940xrCc%2FSgy4k%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+      ],
+      "url_prefix": null
+     },
+     "bold_fields": null,
+     "can_message_follow_status_list": null,
+     "can_set_geofencing": null,
+     "cha_list": null,
+     "cover_url": null,
+     "custom_verify": "",
+     "enterprise_verify_reason": "",
+     "events": null,
+     "followers_detail": null,
+     "geofencing": null,
+     "homepage_bottom_toast": null,
+     "item_list": null,
+     "mutual_relation_avatars": null,
+     "need_points": null,
+     "nickname": "Prisacariu Adrian530",
+     "platform_sync_info": null,
+     "relative_users": null,
+     "search_highlight": null,
+     "sec_uid": "MS4wLjABAAAA2TwMHbV5dNjNAhPD184SmS_oIWe_M5kFwdRXsjq70b9_OpG5keeJRoRWQGQs8ZPo",
+     "shield_edit_field_info": null,
+     "type_label": null,
+     "uid": "6911264917711356934",
+     "unique_id": "prisacariuadrian",
+     "user_profile_guide": null,
+     "user_tags": null,
+     "white_cover_url": null
+    },
+    "user_buried": false,
+    "user_digged": 0
+   },
+   {
+    "allow_download_photo": false,
+    "author_pin": false,
+    "aweme_id": "7670171700356680983",
+    "cid": "7670270327570596630",
+    "collect_stat": 0,
+    "comment_language": "es",
+    "comment_post_item_ids": null,
+    "content_type": 1,
+    "create_time": 1785873996,
+    "digg_count": 14,
+    "fold_status": -1,
+    "image_list": null,
+    "is_author_digged": false,
+    "is_comment_translatable": true,
+    "is_high_purchase_intent": true,
+    "label_list": null,
+    "no_show": false,
+    "reply_comment": null,
+    "reply_comment_total": 1,
+    "reply_id": "0",
+    "reply_to_reply_id": "0",
+    "seeking_help_model_type": 0,
+    "service_id": "0",
+    "share_info": {
+     "acl": {
+      "add_to_story_code": 0,
+      "code": 0,
+      "extra": "{}"
+     },
+     "desc": "Marius’s comment: temple os cand?",
+     "title": "Incepand de anul acesta, materia de clasa a 9-a la Informatica include limbajul de programare python asa ca in urmatoarea perioada voi posta mai multe tutoriale de python. Folosesc site-ul zecelainfo.ro - un site complet si extrem de util pentru elevii care isi doresc sa invete programare! Mult succes tuturor! #informatica #python #tutorial #programare #mateinfo ",
+     "url": "https://m.tiktok.com/v/7670171700356680983.html?_d=f70i62fbaj8i92&comment_author_id=6741417952506446853&preview_pb=0&share_comment_id=7670270327570596630&share_item_id=7670171700356680983&sharer_language=en&source=h5_m&u_code=0"
+    },
+    "sort_extra_score": {
+     "reply_score": 9.6e-05,
+     "show_more_score": 0.261942
+    },
+    "sort_tags": "{\"fine_sort_main_queue\":1,\"rough_sort_main_queue\":1,\"top_list\":1}",
+    "status": 1,
+    "stick_position": 0,
+    "text": "temple os cand?",
+    "text_extra": [],
+    "text_to_image_item_ids": null,
+    "thread_has_more": false,
+    "thread_id": 0,
+    "trans_btn_style": 1,
+    "translated_text_extra": null,
+    "update_reason": "pass",
+    "user": {
+     "account_labels": null,
+     "ad_cover_url": null,
+     "advance_feature_item_order": null,
+     "advanced_feature_info": null,
+     "avatar_thumb": {
+      "uri": "tos-no1a-avt-0068c001-no/6cc193688f12617d3a0090603c9274f5",
+      "url_list": [
+       "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/6cc193688f12617d3a0090603c9274f5~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=9ff16322&x-expires=1796302800&x-signature=BHwVV9f44aCYAhiJDsjGwsq8c5o%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a",
+       "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/6cc193688f12617d3a0090603c9274f5~tplv-tiktokx-cropcenter:100:100.jpg?dr=10399&refresh_token=e794ee70&x-expires=1796302800&x-signature=ZneDJ69w96r8diJ%2BtX5nZ6W5p9Y%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a",
+       "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/6cc193688f12617d3a0090603c9274f5~tplv-tiktokx-cropcenter:100:100.jpeg?dr=10399&refresh_token=fd705919&x-expires=1796302800&x-signature=xwqdOxHPuzOqqtKlJ0BjEkwg9dY%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=no1a"
+      ],
+      "url_prefix": null
+     },
+     "bold_fields": null,
+     "can_message_follow_status_list": null,
+     "can_set_geofencing": null,
+     "cha_list": null,
+     "cover_url": null,
+     "custom_verify": "",
+     "enterprise_verify_reason": "",
+     "events": null,
+     "followers_detail": null,
+     "geofencing": null,
+     "homepage_bottom_toast": null,
+     "item_list": null,
+     "mutual_relation_avatars": null,
+     "need_points": null,
+     "nickname": "Marius",
+     "platform_sync_info": null,
+     "relative_users": null,
+     "search_highlight": null,
+     "sec_uid": "MS4wLjABAAAAjYBC0YBflEGyBIzbTfUurH-EUxMnh1q-2hGbfqeNg8SzdLM7vH80rYQ9prZxHc3_",
+     "shield_edit_field_info": null,
+     "type_label": null,
+     "uid": "6741417952506446853",
+     "unique_id": "marius_barbutean69",
+     "user_profile_guide": null,
+     "user_tags": null,
+     "white_cover_url": null
+    },
+    "user_buried": false,
+    "user_digged": 0
+   }
+  ],
+  "cursor": 20,
+  "extra": {
+   "api_debug_info": null,
+   "fatal_item_ids": null,
+   "now": 1796219673000
+  },
+  "has_filtered_comments": 0,
+  "has_more": 1,
+  "log_pb": {
+   "impr_id": "20261202135433B6957DD217509B3B5918"
+  },
+  "reply_style": 2,
+  "status_code": 0,
+  "status_msg": "",
+  "top_gifts": null,
+  "total": 53
+ }
+}

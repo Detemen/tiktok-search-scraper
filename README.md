@@ -25,12 +25,29 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 playwright install chromium        # only needed for the fallback
 
-python tiktok_scraper.py "python programming"            # headless (default)
-python tiktok_scraper.py "python programming" --headed   # visible window
+python -m tiktok_scraper "python programming"            # headless (default)
+python -m tiktok_scraper "python programming" --headed   # visible window
 ```
 
 Options: `--limit 5` (videos), `--min-comments 20` (scroll the comment list until
-this many are loaded, if the video has them), `--out output/result.json`.
+this many are loaded, if the video has them), `--out output/result.json`,
+`--profile .browser-profile-chrome` (Chrome profile, keeps cookies between runs).
+
+From code:
+
+```python
+import asyncio
+from tiktok_scraper import run
+
+result = asyncio.run(run("python programming", limit=5, headless=True))
+```
+
+Tests (offline, on recorded API responses, no browser needed):
+
+```bash
+pip install -r requirements-dev.txt
+pytest
+```
 
 A run takes about 2.5 minutes (random human-like pauses between actions).
 
@@ -114,8 +131,21 @@ Fields not mapped into the normalized file are still available in `result_raw_ap
   TikTok also marks `#app` as `inert` under its modals; the attribute is removed.
   None of this touches the collected data — it only comes from the API.
 
-## Files
+## Project layout
 
-* `tiktok_scraper.py` — the scraper (single file).
-* `output/result.json` — result of a run for "python programming" (5 videos, 77 comments).
-* `output/result_raw_api.json` — raw intercepted API responses of that run.
+```
+tiktok_scraper/
+  __main__.py     CLI (python -m tiktok_scraper)
+  scraper.py      the flow: search -> Videos tab -> videos -> comments -> JSON
+  browser.py      starts Google Chrome and attaches Playwright over CDP
+  capture.py      ApiCapture: intercepts and groups API responses
+  normalize.py    raw API objects -> output JSON shape
+  navigation.py   pop-ups, search box, tabs, comment panel, captcha wait (DOM only)
+  config.py       base URL and API endpoint paths
+tests/
+  fixtures/       trimmed real responses of /api/search/item/full/ and /api/comment/list/
+  test_normalize.py, test_capture.py
+output/
+  result.json          result of a run for "python programming" (5 videos, 77 comments)
+  result_raw_api.json  raw intercepted API responses of that run
+```
