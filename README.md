@@ -1,5 +1,7 @@
 # TikTok search scraper (Playwright, API interception)
 
+[Українська версія](README.uk.md)
+
 Opens tiktok.com, searches a keyword through the search box, switches to the
 **Videos** tab and collects the first 5 videos plus their first comments.
 
