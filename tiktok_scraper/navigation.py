@@ -181,8 +181,11 @@ async def search_keyword(page: Page, keyword: str) -> None:
     else:  # UI changed: fall back to the search URL TikTok itself uses
         log.warning("Opening the search URL directly")
         await page.goto(f"{BASE_URL}/search?q={quote(keyword)}", wait_until="domcontentloaded")
-    await page.wait_for_load_state("domcontentloaded")
-    await human_pause(2, 3.5)
+    # Wait for the results page itself, not a fixed amount of time.
+    try:
+        await page.locator("#search-tabs").wait_for(state="visible", timeout=20000)
+    except Exception:
+        log.warning("Search tabs did not appear")
     await wait_for_captcha(page)
 
 
@@ -193,13 +196,17 @@ async def open_videos_tab(page: Page, keyword: str, cap: ApiCapture) -> None:
     """Switch the search page to the "Videos" tab (tabs are plain divs in #search-tabs)."""
     await dismiss_popups(page)
     cap.search_items.clear()  # keep only what the Videos tab itself loads
+    captchas_before = cap.verify_required
     tab = page.locator("#search-tabs").get_by_text(VIDEO_TAB_RE).first
     try:
         await tab.click(timeout=15000)
     except Exception as exc:
         log.warning("Videos tab not clickable (%s); opening it by URL", type(exc).__name__)
         await page.goto(f"{BASE_URL}/search/video?q={quote(keyword)}", wait_until="domcontentloaded")
-    await human_pause(2.5, 4)
+    # Done when the Videos tab's search API answered (or TikTok asked for a captcha).
+    await cap.wait_until(
+        lambda: bool(cap.search_items) or cap.verify_required > captchas_before, timeout=20
+    )
     await wait_for_captcha(page)
 
 
@@ -215,9 +222,20 @@ async def collect_search_results(page: Page, cap: ApiCapture, limit: int) -> lis
             await page.reload(wait_until="domcontentloaded")
             await human_pause(3, 5)
             continue
+        have = len(cap.search_items)
         await page.mouse.wheel(0, random.randint(1200, 2000))
-        await human_pause(1.5, 2.5)
+        # the next page of results arrives as another search API response
+        await cap.wait_until(lambda have=have: len(cap.search_items) > have, timeout=6)
     return cap.search_items[:limit]
+
+
+SCROLL_COMMENTS_JS = """() => {
+    const list = document.querySelector('[class*="DivCommentListContainer"], [class*="CommentList"]');
+    if (!list) return;
+    const box = list.closest('[class*="Scroll"], [class*="Container"]') || list;
+    box.scrollBy(0, 3000);
+    list.scrollIntoView(false);
+}"""
 
 
 async def collect_comments(
@@ -229,9 +247,16 @@ async def collect_comments(
     page = await context.new_page()
     try:
         await page.goto(video["url"], wait_until="domcontentloaded")
-        await human_pause(3, 5)
-        await wait_for_captcha(page)
         vid = video["video_id"]
+        comments_tab = page.get_by_text(re.compile(r"^\s*Comments\s*$")).first
+        try:  # the page is usable once its comment controls are rendered
+            await page.locator(
+                "[data-e2e='comment-icon'], [data-e2e='browse-comment']"
+            ).first.wait_for(state="visible", timeout=20000)
+        except Exception:
+            log.warning("comment controls did not appear for %s", vid)
+        await human_pause(0.8, 1.5)
+        await wait_for_captcha(page)
         # The right panel opens on "You may like"; comments load when the
         # "Comments" tab (or the comment icon) is clicked. Guest pop-ups (login,
         # age gate, interests) can show up late, so retry a few times.
@@ -240,25 +265,29 @@ async def collect_comments(
                 break
             await dismiss_popups(page)
             await wait_for_captcha(page)
-            btn = page.get_by_text(re.compile(r"^\s*Comments\s*$")).first
+            captchas_before = cap.verify_required
+            btn = comments_tab
             if not await btn.count():
                 btn = page.locator("[data-e2e='comment-icon'], [data-e2e='browse-comment']").first
             try:
                 await btn.click(timeout=8000)
             except Exception as exc:
                 log.warning("comment tab not clickable (try %d): %s", attempt + 1, type(exc).__name__)
-            await human_pause(2, 3)
+                continue
+            # the click makes the page call /api/comment/list/ - wait for that answer
+            await cap.wait_until(
+                lambda before=captchas_before: vid in cap.comments or cap.verify_required > before,
+                timeout=10,
+            )
         # Scroll the comment list a bit to trigger the next page if needed.
         for _ in range(3):
             have = len(cap.comments.get(vid, []))
             if have >= min_comments or not cap.comment_meta.get(vid, {}).get("has_more", True):
                 break
             # Scroll inside the comment panel to make the page request the next page.
-            await page.evaluate(
-                """() => { const l = document.querySelector('[class*="DivCommentListContainer"], [class*="CommentList"]');
-                           if (l) { const s = l.closest('[class*="Scroll"], [class*="Container"]') || l; s.scrollBy(0, 3000); l.scrollIntoView(false); } }"""
-            )
+            await page.evaluate(SCROLL_COMMENTS_JS)
             await page.mouse.wheel(0, 1500)
-            await human_pause(1.5, 2.5)
+            if not await cap.wait_until(lambda have=have: len(cap.comments.get(vid, [])) > have, timeout=6):
+                break  # no new page of comments came
     finally:
         await page.close()

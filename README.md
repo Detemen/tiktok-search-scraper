@@ -44,14 +44,16 @@ from tiktok_scraper import run
 result = asyncio.run(run("python programming", limit=5, headless=True))
 ```
 
-Tests (offline, on recorded API responses, no browser needed):
+Tests (offline, on recorded API responses, no browser needed) and lint:
 
 ```bash
-pip install -r requirements-dev.txt
+pip install -r requirements-dev.txt     # or: pip install -e ".[dev]"
 pytest
+ruff check .
 ```
 
-A run takes about 2.5 minutes (random human-like pauses between actions).
+A run takes about 2 minutes on a fresh profile (most of it is TikTok's first-visit
+pop-ups and short human-like pauses between clicks).
 
 ## Flow
 
@@ -68,6 +70,18 @@ A run takes about 2.5 minutes (random human-like pauses between actions).
    `/api/comment/list/`, which is intercepted. The comment list is scrolled to load
    more pages until `--min-comments` or `has_more = false`.
 7. Normalize and write the JSON.
+
+**Waiting is event-driven.** Steps never sleep "long enough" for data: after a click
+the code waits for the matching API answer —
+`ApiCapture.wait_until(lambda: video_id in cap.comments, timeout=10)` is woken up by
+an `asyncio.Condition` as soon as a response is parsed. Response handlers run as
+tracked tasks, and `ApiCapture.drain()` waits for the ones still in flight before
+the JSON is written. Random pauses remain only between "human" actions (anti-bot).
+
+**Fallbacks.** If the search box or the Videos tab cannot be clicked after retries
+(e.g. TikTok changed the layout), the script opens the same page by its URL
+(`/search?q=…`, `/search/video?q=…`) and logs a warning. Data still comes only from
+the API. In the runs that produced `output/` both were reached by clicks.
 
 ## Output structure
 
@@ -133,6 +147,31 @@ Fields not mapped into the normalized file are still available in `result_raw_ap
   TikTok also marks `#app` as `inert` under its modals; the attribute is removed.
   None of this touches the collected data — it only comes from the API.
 
+## Scaling this to production
+
+This solution follows the task (one browser, UI navigation). For a data product
+I would change the following:
+
+* **Fewer browsers, more HTTP.** Use the browser only to obtain a valid session
+  (`msToken`, `ttwid`, `s_v_web_id` cookies, device id) and to compute request
+  signatures (`X-Bogus` / `X-Gnarly`, e.g. by calling TikTok's own signing function
+  in an open page). Then call `/api/search/item/full/` and `/api/comment/list/`
+  directly with an async HTTP client (`httpx`/`curl_cffi` with a Chrome TLS fingerprint).
+  This is about 10–50× cheaper than rendering pages.
+* **Session pool.** Many profiles/sessions, each bound to its own residential or
+  mobile proxy with matching timezone/locale; health checks, cool-down after a
+  `bdturing-verify` answer, retirement of burnt sessions.
+* **Captcha as a signal.** Count `bdturing-verify` per proxy/session, back off
+  automatically, and route the rest to a solving service only if the business case needs it.
+* **Queue and workers.** Keywords/video ids go into a queue (Redis/SQS); workers
+  are stateless, results are idempotent by `video_id`/`comment_id`, retries use
+  exponential backoff.
+* **Pagination.** Search uses `offset`/`cursor`, comments use `cursor` + `has_more`;
+  replies come from `/api/comment/list/reply/`.
+* **Storage and monitoring.** Raw responses to object storage (re-parse without
+  re-scraping), normalized rows to a DB; metrics: success rate, captcha rate,
+  latency, items per request; alerts on schema changes (`pydantic` models on the raw API).
+
 ## Project layout
 
 ```
@@ -147,6 +186,7 @@ tiktok_scraper/
 tests/
   fixtures/       trimmed real responses of /api/search/item/full/ and /api/comment/list/
   test_normalize.py, test_capture.py
+pyproject.toml    package metadata, ruff and pytest config
 output/
   result.json          result of a run for "python programming" (5 videos, 77 comments)
   result_raw_api.json  raw intercepted API responses of that run

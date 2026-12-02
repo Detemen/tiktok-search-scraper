@@ -66,3 +66,24 @@ def test_verification_header_is_counted_as_captcha():
                            headers={"bdturing-verify": '{"type":"verify"}'}))
     assert cap.verify_required == 1
     assert cap.search_items == []
+
+
+def test_wait_until_wakes_up_on_matching_response():
+    async def go():
+        cap = ApiCapture()
+        waiter = asyncio.ensure_future(
+            cap.wait_until(lambda: "7670171700356680983" in cap.comments, timeout=5)
+        )
+        await asyncio.sleep(0.05)
+        assert not waiter.done()  # nothing arrived yet
+        await cap.on_response(fixture("comment_list.json"))
+        return await asyncio.wait_for(waiter, 1)
+
+    assert asyncio.run(go()) is True
+
+
+def test_wait_until_times_out_with_false():
+    async def go():
+        return await ApiCapture().wait_until(lambda: False, timeout=0.1)
+
+    assert asyncio.run(go()) is False

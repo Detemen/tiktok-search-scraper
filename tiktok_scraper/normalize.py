@@ -2,14 +2,15 @@
 
 from __future__ import annotations
 
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from typing import Any
 
 from .config import BASE_URL
 
+
 def _ts(value: Any) -> str | None:
     try:
-        return datetime.fromtimestamp(int(value), tz=timezone.utc).isoformat()
+        return datetime.fromtimestamp(int(value), tz=UTC).isoformat()
     except (TypeError, ValueError):
         return None
 

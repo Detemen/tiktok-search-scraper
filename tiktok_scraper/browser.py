@@ -9,9 +9,9 @@ import shutil
 import socket
 import subprocess
 import sys
+from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 from pathlib import Path
-from typing import AsyncIterator
 
 from playwright.async_api import BrowserContext, Playwright
 
@@ -39,6 +39,41 @@ def free_port() -> int:
         return s.getsockname()[1]
 
 
+def chrome_command(chrome: str, port: int, profile: Path, headless: bool) -> list[str]:
+    args = [
+        chrome, f"--remote-debugging-port={port}", f"--user-data-dir={profile.resolve()}",
+        "--no-first-run", "--no-default-browser-check", "--mute-audio",
+        "--lang=en-US", "--accept-lang=en-US,en",
+        "--window-size=1366,900", "about:blank",
+    ]
+    if headless:
+        # Headless Chrome announces itself as "HeadlessChrome" in the UA;
+        # present the same UA a normal window of this Chrome would send.
+        version = subprocess.run([chrome, "--version"], capture_output=True, text=True).stdout
+        major = (re.findall(r"(\d+)\.\d+\.\d+\.\d+", version) or ["131"])[0]
+        platform = {
+            "darwin": "Macintosh; Intel Mac OS X 10_15_7",
+            "win32": "Windows NT 10.0; Win64; x64",
+        }.get(sys.platform, "X11; Linux x86_64")
+        ua = (f"Mozilla/5.0 ({platform}) AppleWebKit/537.36 (KHTML, like Gecko) "
+              f"Chrome/{major}.0.0.0 Safari/537.36")
+        args[1:1] = ["--headless=new", f"--user-agent={ua}"]
+    return args
+
+
+def start_chrome(chrome: str, port: int, profile: Path, headless: bool) -> subprocess.Popen:
+    cmd = chrome_command(chrome, port, profile, headless)
+    return subprocess.Popen(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def stop_chrome(proc: subprocess.Popen) -> None:
+    proc.terminate()
+    try:
+        proc.wait(timeout=10)
+    except subprocess.TimeoutExpired:
+        proc.kill()
+
+
 @asynccontextmanager
 async def open_browser(p: Playwright, headless: bool, profile: Path) -> AsyncIterator[BrowserContext]:
     """Start the locally installed Google Chrome as a normal process and attach over CDP.
@@ -64,25 +99,7 @@ async def open_browser(p: Playwright, headless: bool, profile: Path) -> AsyncIte
         return
 
     port = free_port()
-    args = [
-        chrome, f"--remote-debugging-port={port}", f"--user-data-dir={profile.resolve()}",
-        "--no-first-run", "--no-default-browser-check", "--mute-audio",
-        "--lang=en-US", "--accept-lang=en-US,en",
-        "--window-size=1366,900", "about:blank",
-    ]
-    if headless:
-        # Headless Chrome announces itself as "HeadlessChrome" in the UA;
-        # present the same UA a normal window of this Chrome would send.
-        version = subprocess.run([chrome, "--version"], capture_output=True, text=True).stdout
-        major = (re.findall(r"(\d+)\.\d+\.\d+\.\d+", version) or ["131"])[0]
-        platform = {
-            "darwin": "Macintosh; Intel Mac OS X 10_15_7",
-            "win32": "Windows NT 10.0; Win64; x64",
-        }.get(sys.platform, "X11; Linux x86_64")
-        ua = (f"Mozilla/5.0 ({platform}) AppleWebKit/537.36 (KHTML, like Gecko) "
-              f"Chrome/{major}.0.0.0 Safari/537.36")
-        args[1:1] = ["--headless=new", f"--user-agent={ua}"]
-    proc = subprocess.Popen(args, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    proc = await asyncio.to_thread(start_chrome, chrome, port, profile, headless)
     try:
         browser = None
         for _ in range(40):  # wait for the DevTools endpoint
@@ -96,8 +113,4 @@ async def open_browser(p: Playwright, headless: bool, profile: Path) -> AsyncIte
         yield browser.contexts[0]
         await browser.close()
     finally:
-        proc.terminate()
-        try:
-            proc.wait(timeout=10)
-        except subprocess.TimeoutExpired:
-            proc.kill()
+        await asyncio.to_thread(stop_chrome, proc)

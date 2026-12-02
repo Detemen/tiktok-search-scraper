@@ -2,11 +2,13 @@
 
 from __future__ import annotations
 
+import asyncio
 import logging
 import re
+from collections.abc import Callable
 from dataclasses import dataclass, field
 
-from playwright.async_api import Response
+from playwright.async_api import BrowserContext, Response
 
 from .config import COMMENT_API, SEARCH_API, TOP_SEARCH_API
 
@@ -15,7 +17,12 @@ log = logging.getLogger("tiktok")
 
 @dataclass
 class ApiCapture:
-    """Collects JSON bodies of TikTok API responses seen by the page."""
+    """Collects JSON bodies of TikTok API responses seen by the page.
+
+    Navigation code does not sleep "long enough" for data to show up: it calls
+    :meth:`wait_until` with a condition (e.g. "comments of video X arrived") and is
+    woken up as soon as a matching response has been parsed.
+    """
 
     search_items: list[dict] = field(default_factory=list)
     comments: dict[str, list[dict]] = field(default_factory=dict)  # aweme_id -> comments
@@ -23,8 +30,44 @@ class ApiCapture:
     raw: list[dict] = field(default_factory=list)  # for debugging / audit
     verify_required: int = 0  # API answers that were empty because of a captcha
     keep_raw: bool = True
+    _changed: asyncio.Condition = field(default_factory=asyncio.Condition, repr=False)
+    _tasks: set[asyncio.Task] = field(default_factory=set, repr=False)
+
+    # -- wiring ------------------------------------------------------------- #
+    def attach(self, context: BrowserContext) -> None:
+        """Listen to every response of the browser context (all tabs)."""
+        context.on("response", self._spawn)
+
+    def _spawn(self, response: Response) -> None:
+        # Playwright event handlers are sync; parse the body in a tracked task
+        # so that nothing is lost and drain() can wait for the work in flight.
+        task = asyncio.ensure_future(self.on_response(response))
+        self._tasks.add(task)
+        task.add_done_callback(self._tasks.discard)
+
+    async def drain(self) -> None:
+        """Wait until every response already seen has been parsed."""
+        while self._tasks:
+            await asyncio.gather(*list(self._tasks), return_exceptions=True)
+
+    async def wait_until(self, condition: Callable[[], bool], timeout: float) -> bool:
+        """Block until `condition()` is true (re-checked after each API response)."""
+        async with self._changed:
+            try:
+                await asyncio.wait_for(self._changed.wait_for(condition), timeout)
+            except TimeoutError:
+                pass
+            return condition()
 
     async def on_response(self, response: Response) -> None:
+        try:
+            await self._handle(response)
+        finally:
+            async with self._changed:
+                self._changed.notify_all()
+
+    # -- parsing ------------------------------------------------------------ #
+    async def _handle(self, response: Response) -> None:
         url = response.url
         is_search = any(p in url for p in SEARCH_API)
         is_comment = COMMENT_API in url
